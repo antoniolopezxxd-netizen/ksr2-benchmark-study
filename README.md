@@ -1,20 +1,33 @@
-# KSR2 — Native Transactional Systems & Performance Engineering
+# KSR2 — Transactional Systems and Performance Engineering Study
 
-An empirical engineering study of concurrent transactional execution, crash recovery, SQLite WAL behavior, and performance optimization on ARM64 Linux/Android userspace.
+**Public engineering evidence study — ARM64 Linux/Android userspace**
 
-This repository contains experimental methodology, aggregated benchmark results (`E1–E7`), architectural documentation, data-driven figures, and technical findings from KSR2 v1.0 and v1.1.
+KSR2 examines the engineering of concurrent transactional execution, SQLite WAL behavior, crash recovery, and performance trade-offs in a native C11/POSIX system. The repository connects systems architecture and execution contracts to aggregated benchmark evidence, independent deterministic verification mechanisms, and explicit limitations.
 
-The complete C11/POSIX implementation, internal headers, verification harnesses, and raw per-block evidence remain in a private proprietary repository (`All Rights Reserved`). Controlled live technical walkthroughs may be arranged for qualified hiring teams and commercial engineering evaluations.
+**José Antonio López Reyes directed the systems architecture, execution contracts, experimental methodology, technical diagnosis, and interpretation of results, while guiding and reviewing AI-assisted implementation.**
 
-## Key Verified Results
+This is a public evidence study, not an open-source software release. The complete C11/POSIX implementation, internal headers, verification harnesses, and raw per-block evidence remain proprietary (`All Rights Reserved`). Historical commands and private artifacts referenced in the reports describe the frozen methodology, but are not public reproduction instructions.
 
-| Metric | Verified Result | Exact Scope |
-|---|---:|---|
-| **Integral Throughput Gain** | **+56.3% (`1.563x`)** | `E1` paired `main/w8`, `batch=256`, `N=7` (`6/7` directional, IQR `1.366x–1.688x`) |
-| **Measured Operations** | **3,259,000** | `228` verified experimental blocks (`+116k` canonical acceptance, `+54k` equivalence controls) |
-| **Native Test Suite (ASan+UBSan)** | **187/187** | Native C11/POSIX unit/adversarial suite + async/sync engine runs, `0` failures |
-| **Real-Time Precedence Check** | **467,711 edges** | Independent `I13` suffix-minimum trace verification, `0` violations |
-| **Known Regressions Disclosed** | **`durability` (`batch=1`)** | Documented transparently in `E2` and `LIMITATIONS.md` |
+## Engineering Summary
+
+| Area | Principal Evidence | Exact Scope |
+|---|---|---|
+| **Architecture** | One SQLite WAL writer, bounded FIFO rings, authority fencing, and per-operation acknowledgement reconciliation | `v1.1-C` main batch path |
+| **Confirmatory throughput** | **+56.3% (`1.563x`)** median integral throughput | `E1`, paired `main/w8`, `batch=256`, `N=7`; `6/7` directional, IQR `1.366x–1.688x`, exact sign-permutation p `0.03125` |
+| **Experimental accounting** | **3,259,000** measured operations across **228** reported experimental blocks | `+116k` canonical acceptance operations and `+54k` equivalence-control operations; controls are not measured replicas |
+| **Native verification** | **187/187** tests under ASan+UBSan, `0` failures | Unit/adversarial suite plus async/sync engine runs, export, and recovery |
+| **Trace precedence** | **467,711** real-time precedence relationships checked, `0` violations | Published aggregate I13 result; underlying trace evidence remains private |
+| **Failure and trade-offs** | **7/7** published SIGKILL recovery scenarios passed | External process interruption only; **batch=1** has disclosed performance regressions under the tested durability configuration |
+
+The measured 56.3% gain is specific to the confirmatory E1 workload and device. It is not a universal performance claim. I13 is empirical trace validation, not formal verification. Completion of the final independent adversarial source-code review was not established.
+
+## Reliability Boundaries
+
+- SIGKILL recovery is not electrical power-loss durability or reboot verification.
+- TSan is documented as unusable in the tested environment; the repository makes no race-freedom claim.
+- The VFS diagnostic measures SQLite `xWrite`/`xSync` accounting, not physical NAND or F2FS writes.
+- ASan/UBSan cover the exercised suite and engine paths, with platform limitations described in `LIMITATIONS.md`.
+- Independent deterministic verification mechanisms are distinct from independent human or third-party experimental replication.
 
 ## Visual Summary
 

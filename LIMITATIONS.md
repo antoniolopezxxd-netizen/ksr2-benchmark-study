@@ -46,59 +46,63 @@ first-class result, not a defect to hide.
 
 ## Transactional scope
 
-7. **Physical power loss and reboot.** Interruptions are external `SIGKILL` of
+8. **Physical power loss and reboot.** Interruptions are external `SIGKILL` of
    product-owned processes. No battery pull, kernel panic or forced reboot is
    performed. Crash recovery is `NOT_VERIFIED` for physical power loss.
-8. **Same-UID isolation.** The baseline and workspace live under the same Unix
+9. **Same-UID isolation.** The baseline and workspace live under the same Unix
    UID. SHA-256 before/after proves equality of the verified file contents, not
    immunity to intermediate writes by another same-UID process.
-9. **Single node.** Authority is a single SQLite database. Cross-host or
+10. **Single node.** Authority is a single SQLite database. Cross-host or
    multi-device coordination is not implemented.
-10. **Bounded ambiguity.** A `COMMIT` error is reconciled by operation identity.
+11. **Bounded ambiguity.** A `COMMIT` error is reconciled by operation identity.
     SQLite documents that a failed `COMMIT` (other than `SQLITE_BUSY`) rolls
     back, so a true ambiguity should not occur; the engine still detects it
     defensively. A partial identity set is reported as corruption, never as
     success.
-11. **Busy budget.** The budget bounds handler-managed waiting. A kernel-blocked
+12. **Busy budget.** The budget bounds handler-managed waiting. A kernel-blocked
     I/O call is outside the handler's control. In addition, `ksr2_commit_tx`
     retries `COMMIT` up to 10 times with a 2 ms sleep (a fixed 20 ms bound)
     before rolling back; that fixed bound is independent of the configured
     budget.
-12. **WAL stop threshold.** `--max-wal-bytes` is an admission-stop threshold
+13. **WAL stop threshold.** `--max-wal-bytes` is an admission-stop threshold
     observed after `COMMIT`; it is not a pre-commit physical ceiling. A workload
     that legitimately needs a larger WAL must configure a larger threshold
     (durability runs in this release use 256 MiB).
-13. **VFS statistics.** The shim observes SQLite `xWrite`/`xSync` calls. It does
+14. **VFS statistics.** The shim observes SQLite `xWrite`/`xSync` calls. It does
     not observe F2FS or NAND behaviour; physical write amplification is
     `NOT_OBSERVED`. The shim wraps only the target database files; foreign files
     are left untouched. Functional equivalence is checked on the semantic state,
     not on byte-identical file images.
-14. **I13 scope.** I13 is empirical validation over an observed trace. It is not
+15. **I13 scope.** I13 is empirical validation over an observed trace. It is not
     formal verification, and its resolution is limited by the monotonic clock and
     scheduler. Precedence edges require non-overlapping real-time intervals; a
     run with zero edges is rejected as vacuous.
 
 ## Statistical scope
 
-15. **Primary hypothesis only.** The single confirmatory hypothesis is
+16. **Primary hypothesis only.** The single confirmatory hypothesis is
     `T_integral` at `main/w8` for `v1.1-C` vs `v1.0-reexec` with N=7 paired
     blocks. Everything else (all other worker counts, ablations, profiles,
     Pareto, open-loop, VFS) is secondary/exploratory and is reported without
     confirmatory p-values. Mann-Whitney U is not used on paired data, and
     bootstrap intervals are not presented as asymptotic on N ≤ 10.
-16. **Combined effects.** Each ablation step changes more than one factor
+17. **Combined effects.** Each ablation step changes more than one factor
     (`v1.1-A` = busy handler + no autocheckpoint + `vmhwm`; `v1.1-C` = FIFO
     writer + `_Alignas(64)` + zero-alloc). No individual causal attribution is
     claimed for a single factor inside a step.
-17. **Zero differences.** Paired log differences that are exactly zero are
+18. **Zero differences.** Paired log differences that are exactly zero are
     reported and excluded from the sign permutation; `p_min = 2/2^n` uses the
     non-zero count `n`.
 
 ## Engineering
 
-18. **C11/POSIX only.** No Rust, no lock-free structures beyond the documented
+19. **C11/POSIX only.** No Rust, no lock-free structures beyond the documented
     SPSC rings, no external services.
-19. **Rediscovery.** Historical audits (`ksr2-3-fix1`, `rustcore-r1`) are not
+20. **Rediscovery.** Historical audits (`ksr2-3-fix1`, `rustcore-r1`) are not
     repeated; their conclusions are referenced, not re-derived.
-20. **Documents.** The documentation is self-contained and does not depend on
+21. **Documents.** The documentation is self-contained and does not depend on
     external harness contracts to be understood.
+22. **Independent adversarial review.** Completion of the final independent
+    adversarial source-code review was not established by this public
+    repository. Independent deterministic verification mechanisms are distinct
+    from independent human or third-party experimental replication.
