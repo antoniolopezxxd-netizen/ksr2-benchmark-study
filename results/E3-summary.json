@@ -1,0 +1,165 @@
+{
+  "experiment": "E3",
+  "note": "C records stage histograms and the I13 trace; lean records only minimal counters. Both use the identical transactional path.",
+  "overhead": {
+    "w1": {
+      "directional_consistency": "4/5",
+      "interpretation": "positive log ratio means variant_a has higher integral throughput",
+      "iqr_log_ratio": 0.16789349951541688,
+      "label": "instrumentation overhead: lean vs full at w1 (positive = lean faster)",
+      "max_log_ratio": 0.16648527409248892,
+      "median_log_ratio": 0.0864747414188951,
+      "median_ratio": 1.090323827337142,
+      "median_ratio_quartiles": {
+        "median": 1.090323827337142,
+        "p25": 0.9602316366609817,
+        "p75": 1.1357721909784333
+      },
+      "min_log_ratio": -0.0814666314553456,
+      "n_pairs": 5,
+      "pairs": [
+        {
+          "C": 38183.23245266193,
+          "C_lean": 45099.97771175601,
+          "block": [
+            "E3",
+            1,
+            0
+          ],
+          "ratio": 1.181146142293458
+        },
+        {
+          "C": 41386.43278434364,
+          "C_lean": 41399.06421943818,
+          "block": [
+            "E3",
+            1,
+            1
+          ],
+          "ratio": 1.0003052071474814
+        },
+        {
+          "C": 41441.458928977976,
+          "C_lean": 38199.222870113095,
+          "block": [
+            "E3",
+            1,
+            2
+          ],
+          "ratio": 0.9217634672461363
+        },
+        {
+          "C": 41448.63627049044,
+          "C_lean": 45192.43573634623,
+          "block": [
+            "E3",
+            1,
+            3
+          ],
+          "ratio": 1.0903238273371423
+        },
+        {
+          "C": 41374.92832329655,
+          "C_lean": 45187.267532308644,
+          "block": [
+            "E3",
+            1,
+            4
+          ],
+          "ratio": 1.0921412885412907
+        }
+      ],
+      "sign_permutation": {
+        "exact_combinations": 32,
+        "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+        "n": 5,
+        "observed_sum": 0.2599387987015458,
+        "p_min": 0.0625,
+        "p_two_sided": 0.1875,
+        "zeros": 0
+      },
+      "variant_a": "C_lean",
+      "variant_b": "C"
+    },
+    "w8": {
+      "directional_consistency": "4/5",
+      "interpretation": "positive log ratio means variant_a has higher integral throughput",
+      "iqr_log_ratio": 0.07601496210887593,
+      "label": "instrumentation overhead: lean vs full at w8 (positive = lean faster)",
+      "max_log_ratio": 0.07408839256971333,
+      "median_log_ratio": 0.07257586689175888,
+      "median_ratio": 1.0752743807207623,
+      "median_ratio_quartiles": {
+        "median": 1.0752743807207623,
+        "p25": 0.9978406521756195,
+        "p75": 1.0766488274866561
+      },
+      "min_log_ratio": -0.07466611043828841,
+      "n_pairs": 5,
+      "pairs": [
+        {
+          "C": 35454.64476635912,
+          "C_lean": 38038.43183446055,
+          "block": [
+            "E3",
+            8,
+            0
+          ],
+          "ratio": 1.0728758413778563
+        },
+        {
+          "C": 35490.99276429344,
+          "C_lean": 38220.32078546981,
+          "block": [
+            "E3",
+            8,
+            1
+          ],
+          "ratio": 1.0769019914236457
+        },
+        {
+          "C": 35525.28339098311,
+          "C_lean": 38199.42709816889,
+          "block": [
+            "E3",
+            8,
+            2
+          ],
+          "ratio": 1.0752743807207608
+        },
+        {
+          "C": 35518.32214992617,
+          "C_lean": 38231.770052618784,
+          "block": [
+            "E3",
+            8,
+            3
+          ],
+          "ratio": 1.076395723064814
+        },
+        {
+          "C": 38273.901249499824,
+          "C_lean": 35520.220431721005,
+          "block": [
+            "E3",
+            8,
+            4
+          ],
+          "ratio": 0.9280533019137994
+        }
+      ],
+      "sign_permutation": {
+        "exact_combinations": 32,
+        "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+        "n": 5,
+        "observed_sum": 0.21595906079939553,
+        "p_min": 0.0625,
+        "p_two_sided": 0.375,
+        "zeros": 0
+      },
+      "variant_a": "C_lean",
+      "variant_b": "C"
+    }
+  },
+  "schema": "ksr2.experiment/v1"
+}

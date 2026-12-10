@@ -1,0 +1,183 @@
+{
+  "experiment": "E7",
+  "note": "Readers hold BEGIN DEFERRED + SELECT snapshots in separate connections. Phase (c) pauses writers (no run active) and attempts TRUNCATE under the snapshot, with and without a busy callback.",
+  "phases": [
+    {
+      "admission": {
+        "battery": {
+          "charge_counter": 1713836,
+          "current": -944000,
+          "current_average": -1330,
+          "cycle": 0,
+          "health": "GOOD",
+          "level": 45,
+          "percentage": 45,
+          "plugged": "UNPLUGGED",
+          "present": true,
+          "scale": 100,
+          "status": "DISCHARGING",
+          "technology": "Li-ion",
+          "temperature": 32.2,
+          "voltage": 3676
+        },
+        "decision": "ADMIT",
+        "gates": {
+          "battery_ge_20_or_charging": true,
+          "battery_temp_le_40": true,
+          "headroom_lt_0_9": true,
+          "mem_available_ge_1500mib": true,
+          "sample_fresh": true,
+          "storage_ge_2gib": true,
+          "telemetry_complete": true,
+          "thermal_status_eq_0": true
+        },
+        "max_sample_age_s": 15.0,
+        "memory": {
+          "MemAvailable_kb": 2063284,
+          "MemTotal_kb": 7373748
+        },
+        "probe_interval_guard_s": 10.5,
+        "reasons": [],
+        "sample_age_s": 8.994307454999216,
+        "schema": "ksr2.admission/v1",
+        "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+        "storage_free_bytes": 27778285568,
+        "thermal": {
+          "battery_temp_tenths": -1,
+          "headroom_10s": 0.843333,
+          "memavailable_kb": 2060772,
+          "source": "NDK_AThermal(dlopen)+sysfs",
+          "thermal_status": 0
+        },
+        "ts_mono": 24951.173132999,
+        "ts_utc": "2026-12-09T20:27:25Z"
+      },
+      "committed": 10000,
+      "passive": {
+        "busy": 0,
+        "busy_timeout_ms": 0,
+        "mode": "PASSIVE",
+        "pnCkpt": 0,
+        "pnLog": 2626
+      },
+      "pinning_demonstrated": true,
+      "reader_snapshot_stable": true,
+      "readers": 2,
+      "run_rc": 0,
+      "status": "PASS",
+      "truncate_after_reader_close": {
+        "busy": 0,
+        "busy_timeout_ms": 0,
+        "mode": "TRUNCATE",
+        "pnCkpt": 0,
+        "pnLog": 0
+      },
+      "truncate_under_snapshot_no_callback": {
+        "busy": 1,
+        "busy_timeout_ms": 0,
+        "mode": "TRUNCATE",
+        "pnCkpt": 0,
+        "pnLog": 2626
+      },
+      "truncate_under_snapshot_with_callback": {
+        "busy": 1,
+        "busy_timeout_ms": 100,
+        "mode": "TRUNCATE",
+        "pnCkpt": 0,
+        "pnLog": 2626
+      },
+      "truncated_after_close": true,
+      "verification": "VERIFIED",
+      "writer_continued_under_snapshot": true
+    },
+    {
+      "admission": {
+        "battery": {
+          "charge_counter": 1713836,
+          "current": -944000,
+          "current_average": -1330,
+          "cycle": 0,
+          "health": "GOOD",
+          "level": 45,
+          "percentage": 45,
+          "plugged": "UNPLUGGED",
+          "present": true,
+          "scale": 100,
+          "status": "DISCHARGING",
+          "technology": "Li-ion",
+          "temperature": 32.2,
+          "voltage": 3676
+        },
+        "decision": "ADMIT",
+        "gates": {
+          "battery_ge_20_or_charging": true,
+          "battery_temp_le_40": true,
+          "headroom_lt_0_9": true,
+          "mem_available_ge_1500mib": true,
+          "sample_fresh": true,
+          "storage_ge_2gib": true,
+          "telemetry_complete": true,
+          "thermal_status_eq_0": true
+        },
+        "max_sample_age_s": 15.0,
+        "memory": {
+          "MemAvailable_kb": 2063284,
+          "MemTotal_kb": 7373748
+        },
+        "probe_interval_guard_s": 10.5,
+        "reasons": [],
+        "sample_age_s": 10.106602799998655,
+        "schema": "ksr2.admission/v1",
+        "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+        "storage_free_bytes": 27778285568,
+        "thermal": {
+          "battery_temp_tenths": -1,
+          "headroom_10s": 0.843333,
+          "memavailable_kb": 2060772,
+          "source": "NDK_AThermal(dlopen)+sysfs",
+          "thermal_status": 0
+        },
+        "ts_mono": 24951.173132999,
+        "ts_utc": "2026-12-09T20:27:25Z"
+      },
+      "committed": 10000,
+      "passive": {
+        "busy": 0,
+        "busy_timeout_ms": 0,
+        "mode": "PASSIVE",
+        "pnCkpt": 0,
+        "pnLog": 2906
+      },
+      "pinning_demonstrated": true,
+      "reader_snapshot_stable": true,
+      "readers": 4,
+      "run_rc": 0,
+      "status": "PASS",
+      "truncate_after_reader_close": {
+        "busy": 0,
+        "busy_timeout_ms": 0,
+        "mode": "TRUNCATE",
+        "pnCkpt": 0,
+        "pnLog": 0
+      },
+      "truncate_under_snapshot_no_callback": {
+        "busy": 1,
+        "busy_timeout_ms": 0,
+        "mode": "TRUNCATE",
+        "pnCkpt": 0,
+        "pnLog": 2906
+      },
+      "truncate_under_snapshot_with_callback": {
+        "busy": 1,
+        "busy_timeout_ms": 100,
+        "mode": "TRUNCATE",
+        "pnCkpt": 0,
+        "pnLog": 2906
+      },
+      "truncated_after_close": true,
+      "verification": "VERIFIED",
+      "writer_continued_under_snapshot": true
+    }
+  ],
+  "schema": "ksr2.experiment/v1"
+}

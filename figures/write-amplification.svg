@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+<title>VFS Write Accounting</title>
+<rect width="960" height="380" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="40" y="38" font-size="19" font-weight="700" fill="#1f2328">E4 — VFS-Level WAL Write Accounting (wal_xwrite_bytes / logical payload)</text>
+<text x="40" y="60" font-size="12" fill="#59636e">Measured via diagnostic VFS shim with 4/4 functional-equivalence controls. Physical NAND WAF is explicitly NOT_OBSERVED.</text>
+<line x1="80" y1="320.0" x2="910" y2="320.0" stroke="#e5e7eb"/>
+<text x="70" y="324.0" text-anchor="end" font-size="11" fill="#4b5563">0.0x</text>
+<line x1="80" y1="261.2" x2="910" y2="261.2" stroke="#e5e7eb"/>
+<text x="70" y="265.2" text-anchor="end" font-size="11" fill="#4b5563">249.6x</text>
+<line x1="80" y1="202.5" x2="910" y2="202.5" stroke="#e5e7eb"/>
+<text x="70" y="206.5" text-anchor="end" font-size="11" fill="#4b5563">499.3x</text>
+<line x1="80" y1="143.8" x2="910" y2="143.8" stroke="#e5e7eb"/>
+<text x="70" y="147.8" text-anchor="end" font-size="11" fill="#4b5563">748.9x</text>
+<line x1="80" y1="85.0" x2="910" y2="85.0" stroke="#e5e7eb"/>
+<text x="70" y="89.0" text-anchor="end" font-size="11" fill="#4b5563">998.6x</text>
+<rect x="138.8" y="314.0" width="90.0" height="6.0" rx="5" fill="#7c3aed" opacity="0.88"/>
+<text x="183.8" y="306.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">25.64x</text>
+<text x="183.8" y="342" text-anchor="middle" font-size="12" fill="#374151">main w1</text>
+<rect x="346.2" y="311.9" width="90.0" height="8.1" rx="5" fill="#7c3aed" opacity="0.88"/>
+<text x="391.2" y="303.9" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">34.41x</text>
+<text x="391.2" y="342" text-anchor="middle" font-size="12" fill="#374151">main w8</text>
+<rect x="553.8" y="120.8" width="90.0" height="199.2" rx="5" fill="#dc2626" opacity="0.88"/>
+<text x="598.8" y="112.8" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">846.25x</text>
+<text x="598.8" y="342" text-anchor="middle" font-size="12" fill="#374151">durability w1</text>
+<rect x="761.2" y="121.0" width="90.0" height="199.0" rx="5" fill="#dc2626" opacity="0.88"/>
+<text x="806.2" y="113.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">845.48x</text>
+<text x="806.2" y="342" text-anchor="middle" font-size="12" fill="#374151">durability w8</text>
+</svg>

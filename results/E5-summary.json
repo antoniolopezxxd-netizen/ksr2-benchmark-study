@@ -1,0 +1,135 @@
+{
+  "experiment": "E5",
+  "note": "Exploratory Pareto frontier. batch=1 points use a 1 GiB admission stop threshold so the WAL can grow for the measurement.",
+  "points": {
+    "w1_b1": {
+      "batch_size": 1,
+      "blocks": 3,
+      "level": 1,
+      "max_ns": 52764654,
+      "median_t_integral": 1344.2371030959557,
+      "median_wal_frames_peak": 82098,
+      "p50_ns": 487307,
+      "p99_ns": 2989885,
+      "physical_tx": [
+        10000,
+        10000,
+        10000
+      ],
+      "wal_frames_per_op": 8.2098
+    },
+    "w1_b16": {
+      "batch_size": 16,
+      "blocks": 3,
+      "level": 1,
+      "max_ns": 25845384,
+      "median_t_integral": 11044.610761143163,
+      "median_wal_frames_peak": 14549,
+      "p50_ns": 1055807,
+      "p99_ns": 2628731,
+      "physical_tx": [
+        1155,
+        1145,
+        1150
+      ],
+      "wal_frames_per_op": 1.4549
+    },
+    "w1_b256": {
+      "batch_size": 256,
+      "blocks": 3,
+      "level": 1,
+      "max_ns": 16469308,
+      "median_t_integral": 32949.08787995706,
+      "median_wal_frames_peak": 2393,
+      "p50_ns": 4949693,
+      "p99_ns": 9169461,
+      "physical_tx": [
+        82,
+        82,
+        81
+      ],
+      "wal_frames_per_op": 0.2393
+    },
+    "w1_b64": {
+      "batch_size": 64,
+      "blocks": 3,
+      "level": 1,
+      "max_ns": 5787115,
+      "median_t_integral": 21993.850831485397,
+      "median_wal_frames_peak": 5736,
+      "p50_ns": 1872308,
+      "p99_ns": 3341692,
+      "physical_tx": [
+        307,
+        314,
+        300
+      ],
+      "wal_frames_per_op": 0.5736
+    },
+    "w8_b1": {
+      "batch_size": 1,
+      "blocks": 3,
+      "level": 8,
+      "max_ns": 58479538,
+      "median_t_integral": 2488.4697011449884,
+      "median_wal_frames_peak": 82465,
+      "p50_ns": 2738423,
+      "p99_ns": 5522192,
+      "physical_tx": [
+        10000,
+        10000,
+        10000
+      ],
+      "wal_frames_per_op": 8.2465
+    },
+    "w8_b16": {
+      "batch_size": 16,
+      "blocks": 3,
+      "level": 8,
+      "max_ns": 16521346,
+      "median_t_integral": 9474.242928557824,
+      "median_wal_frames_peak": 21514,
+      "p50_ns": 1118461,
+      "p99_ns": 2715923,
+      "physical_tx": [
+        1417,
+        1402,
+        1422
+      ],
+      "wal_frames_per_op": 2.1514
+    },
+    "w8_b256": {
+      "batch_size": 256,
+      "blocks": 3,
+      "level": 8,
+      "max_ns": 8767385,
+      "median_t_integral": 32938.70242514522,
+      "median_wal_frames_peak": 2847,
+      "p50_ns": 4874924,
+      "p99_ns": 7636923,
+      "physical_tx": [
+        82,
+        85,
+        81
+      ],
+      "wal_frames_per_op": 0.2847
+    },
+    "w8_b64": {
+      "batch_size": 64,
+      "blocks": 3,
+      "level": 8,
+      "max_ns": 13980730,
+      "median_t_integral": 22019.317053530496,
+      "median_wal_frames_peak": 8173,
+      "p50_ns": 1857384,
+      "p99_ns": 3552193,
+      "physical_tx": [
+        351,
+        333,
+        359
+      ],
+      "wal_frames_per_op": 0.8173
+    }
+  },
+  "schema": "ksr2.experiment/v1"
+}

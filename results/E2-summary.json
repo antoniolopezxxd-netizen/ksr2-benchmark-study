@@ -1,0 +1,643 @@
+{
+  "experiment": "E2",
+  "note": "Exploratory paired medians; no confirmatory p-values.",
+  "profiles": {
+    "durability": {
+      "w1": {
+        "directional_consistency": "0/5",
+        "interpretation": "positive log ratio means variant_a has higher integral throughput",
+        "iqr_log_ratio": 0.10454829246285513,
+        "label": "durability/w1 C vs v1_0",
+        "max_log_ratio": -0.779157487171517,
+        "median_log_ratio": -0.8602716571199407,
+        "median_ratio": 0.4230471429379556,
+        "median_ratio_quartiles": {
+          "median": 0.4230471429379556,
+          "p25": 0.4105807043579907,
+          "p75": 0.45583039620136406
+        },
+        "min_log_ratio": -0.9144205900797804,
+        "n_pairs": 5,
+        "pairs": [
+          {
+            "C": 1325.414323822147,
+            "block": [
+              "E2-durability",
+              1,
+              0
+            ],
+            "ratio": 0.4007487566400662,
+            "v1_0": 3307.3448185706343
+          },
+          {
+            "C": 1283.8672456070462,
+            "block": [
+              "E2-durability",
+              1,
+              1
+            ],
+            "ratio": 0.45288752819969286,
+            "v1_0": 2834.8478720768558
+          },
+          {
+            "C": 1283.12241783973,
+            "block": [
+              "E2-durability",
+              1,
+              2
+            ],
+            "ratio": 0.42065386853467235,
+            "v1_0": 3050.304570618655
+          },
+          {
+            "C": 1529.3115954268305,
+            "block": [
+              "E2-durability",
+              1,
+              3
+            ],
+            "ratio": 0.42304714293795537,
+            "v1_0": 3614.9909553960074
+          },
+          {
+            "C": 1659.4136475641617,
+            "block": [
+              "E2-durability",
+              1,
+              4
+            ],
+            "ratio": 0.45879238699078245,
+            "v1_0": 3616.916266741586
+          }
+        ],
+        "sign_permutation": {
+          "exact_combinations": 32,
+          "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+          "n": 5,
+          "observed_sum": -4.211906149280874,
+          "p_min": 0.0625,
+          "p_two_sided": 0.0625,
+          "zeros": 0
+        },
+        "variant_a": "C",
+        "variant_b": "v1_0"
+      },
+      "w2": {
+        "directional_consistency": "0/5",
+        "interpretation": "positive log ratio means variant_a has higher integral throughput",
+        "iqr_log_ratio": 0.28367721898444076,
+        "label": "durability/w2 C vs v1_0",
+        "max_log_ratio": -0.2049390300259457,
+        "median_log_ratio": -0.3246602976207571,
+        "median_ratio": 0.7227728395968932,
+        "median_ratio_quartiles": {
+          "median": 0.7227728395968932,
+          "p25": 0.6005989075567624,
+          "p75": 0.7975978759657758
+        },
+        "min_log_ratio": -0.5597459296016307,
+        "n_pairs": 5,
+        "pairs": [
+          {
+            "C": 2212.565886508179,
+            "block": [
+              "E2-durability",
+              2,
+              0
+            ],
+            "ratio": 0.7808576463817284,
+            "v1_0": 2833.507357916745
+          },
+          {
+            "C": 2094.018619563345,
+            "block": [
+              "E2-durability",
+              2,
+              1
+            ],
+            "ratio": 0.6313404919344948,
+            "v1_0": 3316.7817466404663
+          },
+          {
+            "C": 2211.950173843022,
+            "block": [
+              "E2-durability",
+              2,
+              2
+            ],
+            "ratio": 0.7227728395968936,
+            "v1_0": 3060.3670374175595
+          },
+          {
+            "C": 2488.683430715958,
+            "block": [
+              "E2-durability",
+              2,
+              3
+            ],
+            "ratio": 0.8146969869513497,
+            "v1_0": 3054.7350371685757
+          },
+          {
+            "C": 1892.0587072901733,
+            "block": [
+              "E2-durability",
+              2,
+              4
+            ],
+            "ratio": 0.5713542096010582,
+            "v1_0": 3311.533678226126
+          }
+        ],
+        "sign_permutation": {
+          "exact_combinations": 32,
+          "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+          "n": 5,
+          "observed_sum": -1.7966176290693596,
+          "p_min": 0.0625,
+          "p_two_sided": 0.0625,
+          "zeros": 0
+        },
+        "variant_a": "C",
+        "variant_b": "v1_0"
+      },
+      "w4": {
+        "directional_consistency": "0/5",
+        "interpretation": "positive log ratio means variant_a has higher integral throughput",
+        "iqr_log_ratio": 0.22860558061621195,
+        "label": "durability/w4 C vs v1_0",
+        "max_log_ratio": -0.05534222195146121,
+        "median_log_ratio": -0.23740606511188567,
+        "median_ratio": 0.7886709712211033,
+        "median_ratio_quartiles": {
+          "median": 0.7886709712211033,
+          "p25": 0.7143249131563475,
+          "p75": 0.8977965646129623
+        },
+        "min_log_ratio": -0.3843179773430956,
+        "n_pairs": 5,
+        "pairs": [
+          {
+            "C": 2090.3276414743414,
+            "block": [
+              "E2-durability",
+              4,
+              0
+            ],
+            "ratio": 0.788670971221103,
+            "v1_0": 2650.4432364714494
+          },
+          {
+            "C": 1989.8812251321935,
+            "block": [
+              "E2-durability",
+              4,
+              1
+            ],
+            "ratio": 0.8519040837637076,
+            "v1_0": 2335.8043036264235
+          },
+          {
+            "C": 1986.7522604298779,
+            "block": [
+              "E2-durability",
+              4,
+              2
+            ],
+            "ratio": 0.7493742589638642,
+            "v1_0": 2651.214979250684
+          },
+          {
+            "C": 2209.0933179914573,
+            "block": [
+              "E2-durability",
+              4,
+              3
+            ],
+            "ratio": 0.946161295377013,
+            "v1_0": 2334.7956936995706
+          },
+          {
+            "C": 1801.4382699308023,
+            "block": [
+              "E2-durability",
+              4,
+              4
+            ],
+            "ratio": 0.6809148772488441,
+            "v1_0": 2645.6144962044305
+          }
+        ],
+        "sign_permutation": {
+          "exact_combinations": 32,
+          "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+          "n": 5,
+          "observed_sum": -1.1258643427118287,
+          "p_min": 0.0625,
+          "p_two_sided": 0.0625,
+          "zeros": 0
+        },
+        "variant_a": "C",
+        "variant_b": "v1_0"
+      },
+      "w8": {
+        "directional_consistency": "1/5",
+        "interpretation": "positive log ratio means variant_a has higher integral throughput",
+        "iqr_log_ratio": 0.3245946784564797,
+        "label": "durability/w8 C vs v1_0",
+        "max_log_ratio": 0.05066814634525851,
+        "median_log_ratio": -0.3016817833197134,
+        "median_ratio": 0.7395733720314936,
+        "median_ratio_quartiles": {
+          "median": 0.7395733720314936,
+          "p25": 0.7208059863014697,
+          "p75": 0.9972133008883429
+        },
+        "min_log_ratio": -0.345803382387893,
+        "n_pairs": 5,
+        "pairs": [
+          {
+            "C": 2211.9032218149623,
+            "block": [
+              "E2-durability",
+              8,
+              0
+            ],
+            "ratio": 0.9453034189983879,
+            "v1_0": 2339.887042996863
+          },
+          {
+            "C": 1719.17808004059,
+            "block": [
+              "E2-durability",
+              8,
+              1
+            ],
+            "ratio": 0.7342048861332389,
+            "v1_0": 2341.5508565937334
+          },
+          {
+            "C": 1656.0817045275803,
+            "block": [
+              "E2-durability",
+              8,
+              2
+            ],
+            "ratio": 0.7076516101988297,
+            "v1_0": 2340.2500335755176
+          },
+          {
+            "C": 1729.2538525301327,
+            "block": [
+              "E2-durability",
+              8,
+              3
+            ],
+            "ratio": 0.7395733720314942,
+            "v1_0": 2338.1775465768037
+          },
+          {
+            "C": 2094.07823855081,
+            "block": [
+              "E2-durability",
+              8,
+              4
+            ],
+            "ratio": 1.051973734023192,
+            "v1_0": 1990.6183689037273
+          }
+        ],
+        "sign_permutation": {
+          "exact_combinations": 32,
+          "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+          "n": 5,
+          "observed_sum": -0.9620334969778153,
+          "p_min": 0.0625,
+          "p_two_sided": 0.125,
+          "zeros": 0
+        },
+        "variant_a": "C",
+        "variant_b": "v1_0"
+      }
+    },
+    "reduced_group": {
+      "w1": {
+        "directional_consistency": "0/5",
+        "interpretation": "positive log ratio means variant_a has higher integral throughput",
+        "iqr_log_ratio": 0.006767789466667118,
+        "label": "reduced_group/w1 C vs v1_0",
+        "max_log_ratio": -0.0007151321626377438,
+        "median_log_ratio": -0.004209832152531234,
+        "median_ratio": 0.9957990167689985,
+        "median_ratio_quartiles": {
+          "median": 0.9957990167689985,
+          "p25": 0.9915287100890917,
+          "p75": 0.9982619264444021
+        },
+        "min_log_ratio": -0.01142432063715404,
+        "n_pairs": 5,
+        "pairs": [
+          {
+            "C": 19213.616275057517,
+            "block": [
+              "E2-reduced_group",
+              1,
+              0
+            ],
+            "ratio": 0.9886406891142661,
+            "v1_0": 19434.37740992757
+          },
+          {
+            "C": 19556.967029243417,
+            "block": [
+              "E2-reduced_group",
+              1,
+              1
+            ],
+            "ratio": 0.9957990167689982,
+            "v1_0": 19639.472122294905
+          },
+          {
+            "C": 19640.332676324095,
+            "block": [
+              "E2-reduced_group",
+              1,
+              2
+            ],
+            "ratio": 0.9972397770865229,
+            "v1_0": 19694.69442314479
+          },
+          {
+            "C": 19562.154000555547,
+            "block": [
+              "E2-reduced_group",
+              1,
+              3
+            ],
+            "ratio": 0.994425167561871,
+            "v1_0": 19671.82110697981
+          },
+          {
+            "C": 19627.06303454412,
+            "block": [
+              "E2-reduced_group",
+              1,
+              4
+            ],
+            "ratio": 0.9992851234834227,
+            "v1_0": 19641.10399855234
+          }
+        ],
+        "sign_permutation": {
+          "exact_combinations": 32,
+          "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+          "n": 5,
+          "observed_sum": -0.024703754117492593,
+          "p_min": 0.0625,
+          "p_two_sided": 0.0625,
+          "zeros": 0
+        },
+        "variant_a": "C",
+        "variant_b": "v1_0"
+      },
+      "w2": {
+        "directional_consistency": "2/5",
+        "interpretation": "positive log ratio means variant_a has higher integral throughput",
+        "iqr_log_ratio": 0.2110677318966152,
+        "label": "reduced_group/w2 C vs v1_0",
+        "max_log_ratio": 0.40781895229655696,
+        "median_log_ratio": -0.001421790541279222,
+        "median_ratio": 0.9985792197240405,
+        "median_ratio_quartiles": {
+          "median": 0.9985792197240405,
+          "p25": 0.9942378405772132,
+          "p75": 1.227879757006666
+        },
+        "min_log_ratio": -0.007561083265464674,
+        "n_pairs": 5,
+        "pairs": [
+          {
+            "C": 19531.61678992644,
+            "block": [
+              "E2-reduced_group",
+              2,
+              0
+            ],
+            "ratio": 0.9960114094815351,
+            "v1_0": 19609.832381431705
+          },
+          {
+            "C": 19660.4118015713,
+            "block": [
+              "E2-reduced_group",
+              2,
+              1
+            ],
+            "ratio": 1.0027626712329454,
+            "v1_0": 19606.246189238245
+          },
+          {
+            "C": 19245.02516828025,
+            "block": [
+              "E2-reduced_group",
+              2,
+              2
+            ],
+            "ratio": 0.9924674298160905,
+            "v1_0": 19391.089913999956
+          },
+          {
+            "C": 19564.23675514683,
+            "block": [
+              "E2-reduced_group",
+              2,
+              3
+            ],
+            "ratio": 1.503534924981775,
+            "v1_0": 13012.159830862576
+          },
+          {
+            "C": 19654.1697497335,
+            "block": [
+              "E2-reduced_group",
+              2,
+              4
+            ],
+            "ratio": 0.9985792197240394,
+            "v1_0": 19682.133737136042
+          }
+        ],
+        "sign_permutation": {
+          "exact_combinations": 32,
+          "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+          "n": 5,
+          "observed_sum": 0.3975983744002125,
+          "p_min": 0.0625,
+          "p_two_sided": 0.875,
+          "zeros": 0
+        },
+        "variant_a": "C",
+        "variant_b": "v1_0"
+      },
+      "w4": {
+        "directional_consistency": "5/5",
+        "interpretation": "positive log ratio means variant_a has higher integral throughput",
+        "iqr_log_ratio": 0.012491393114754779,
+        "label": "reduced_group/w4 C vs v1_0",
+        "max_log_ratio": 0.40460637492506635,
+        "median_log_ratio": 0.39990156972258184,
+        "median_ratio": 1.4916778641489714,
+        "median_ratio_quartiles": {
+          "median": 1.4916778641489714,
+          "p25": 1.4797624513549583,
+          "p75": 1.4983626753498762
+        },
+        "min_log_ratio": 0.39036657205650016,
+        "n_pairs": 5,
+        "pairs": [
+          {
+            "C": 19526.878762795648,
+            "block": [
+              "E2-reduced_group",
+              4,
+              0
+            ],
+            "ratio": 1.4820059860683743,
+            "v1_0": 13175.978333662919
+          },
+          {
+            "C": 19642.862702168746,
+            "block": [
+              "E2-reduced_group",
+              4,
+              1
+            ],
+            "ratio": 1.4916778641489719,
+            "v1_0": 13168.300726494552
+          },
+          {
+            "C": 19450.675576540267,
+            "block": [
+              "E2-reduced_group",
+              4,
+              2
+            ],
+            "ratio": 1.4775223130164927,
+            "v1_0": 13164.387031712562
+          },
+          {
+            "C": 19680.926715257512,
+            "block": [
+              "E2-reduced_group",
+              4,
+              3
+            ],
+            "ratio": 1.4980129791987382,
+            "v1_0": 13138.02149149903
+          },
+          {
+            "C": 19508.286232511808,
+            "block": [
+              "E2-reduced_group",
+              4,
+              4
+            ],
+            "ratio": 1.4987124531340834,
+            "v1_0": 13016.697226820525
+          }
+        ],
+        "sign_permutation": {
+          "exact_combinations": 32,
+          "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+          "n": 5,
+          "observed_sum": 1.9924106321614445,
+          "p_min": 0.0625,
+          "p_two_sided": 0.0625,
+          "zeros": 0
+        },
+        "variant_a": "C",
+        "variant_b": "v1_0"
+      },
+      "w8": {
+        "directional_consistency": "5/5",
+        "interpretation": "positive log ratio means variant_a has higher integral throughput",
+        "iqr_log_ratio": 0.0061264802073459634,
+        "label": "reduced_group/w8 C vs v1_0",
+        "max_log_ratio": 0.6891267589880847,
+        "median_log_ratio": 0.6862740519544523,
+        "median_ratio": 1.986300874642925,
+        "median_ratio_quartiles": {
+          "median": 1.986300874642925,
+          "p25": 1.977832327286679,
+          "p75": 1.9899866715515397
+        },
+        "min_log_ratio": 0.6811445724156613,
+        "n_pairs": 5,
+        "pairs": [
+          {
+            "C": 19643.040770377014,
+            "block": [
+              "E2-reduced_group",
+              8,
+              0
+            ],
+            "ratio": 1.9863008746429243,
+            "v1_0": 9889.257474101565
+          },
+          {
+            "C": 19568.978186644643,
+            "block": [
+              "E2-reduced_group",
+              8,
+              1
+            ],
+            "ratio": 1.9795278351486445,
+            "v1_0": 9885.679725829767
+          },
+          {
+            "C": 19526.167476452327,
+            "block": [
+              "E2-reduced_group",
+              8,
+              2
+            ],
+            "ratio": 1.9761382716634002,
+            "v1_0": 9880.972276305502
+          },
+          {
+            "C": 19665.29684446096,
+            "block": [
+              "E2-reduced_group",
+              8,
+              3
+            ],
+            "ratio": 1.9880000293824152,
+            "v1_0": 9892.00027857651
+          },
+          {
+            "C": 19647.10035506846,
+            "block": [
+              "E2-reduced_group",
+              8,
+              4
+            ],
+            "ratio": 1.991975299005899,
+            "v1_0": 9863.12448998409
+          }
+        ],
+        "sign_permutation": {
+          "exact_combinations": 32,
+          "method": "paired sign permutation over log(T_integral) differences; zero differences are reported and excluded from the permutation",
+          "n": 5,
+          "observed_sum": 3.426532855544469,
+          "p_min": 0.0625,
+          "p_two_sided": 0.0625,
+          "zeros": 0
+        },
+        "variant_a": "C",
+        "variant_b": "v1_0"
+      }
+    }
+  },
+  "schema": "ksr2.experiment/v1"
+}

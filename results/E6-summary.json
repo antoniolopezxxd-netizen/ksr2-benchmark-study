@@ -1,0 +1,2444 @@
+{
+  "accounting": [
+    {
+      "admitted": 10000,
+      "capacity_t_integral": 39806.137977904524,
+      "committed": 10000,
+      "failed": 0,
+      "latency_basis": "scheduled",
+      "max_ns": 13070014,
+      "p50_ns": 857646,
+      "p99_ns": 4628651,
+      "pending": 0,
+      "rejected_backpressure": 0,
+      "rejection_fraction": 0.0,
+      "scheduled": 10000,
+      "target_rate": 9951
+    },
+    {
+      "admitted": 10000,
+      "capacity_t_integral": 39806.137977904524,
+      "committed": 10000,
+      "failed": 0,
+      "latency_basis": "scheduled",
+      "max_ns": 11388979,
+      "p50_ns": 1221461,
+      "p99_ns": 6375437,
+      "pending": 0,
+      "rejected_backpressure": 0,
+      "rejection_fraction": 0.0,
+      "scheduled": 10000,
+      "target_rate": 19903
+    },
+    {
+      "admitted": 10000,
+      "capacity_t_integral": 39806.137977904524,
+      "committed": 10000,
+      "failed": 0,
+      "latency_basis": "scheduled",
+      "max_ns": 8160981,
+      "p50_ns": 1276925,
+      "p99_ns": 5950435,
+      "pending": 0,
+      "rejected_backpressure": 0,
+      "rejection_fraction": 0.0,
+      "scheduled": 10000,
+      "target_rate": 29854
+    },
+    {
+      "admitted": 10000,
+      "capacity_t_integral": 39806.137977904524,
+      "committed": 10000,
+      "failed": 0,
+      "latency_basis": "scheduled",
+      "max_ns": 17915145,
+      "p50_ns": 3247914,
+      "p99_ns": 13947114,
+      "pending": 0,
+      "rejected_backpressure": 0,
+      "rejection_fraction": 0.0,
+      "scheduled": 10000,
+      "target_rate": 35825
+    },
+    {
+      "admitted": 10000,
+      "capacity_t_integral": 39806.137977904524,
+      "committed": 10000,
+      "failed": 0,
+      "latency_basis": "scheduled",
+      "max_ns": 12198360,
+      "p50_ns": 2940367,
+      "p99_ns": 11133128,
+      "pending": 0,
+      "rejected_backpressure": 0,
+      "rejection_fraction": 0.0,
+      "scheduled": 10000,
+      "target_rate": 37616
+    },
+    {
+      "admitted": 10000,
+      "capacity_t_integral": 39806.137977904524,
+      "committed": 10000,
+      "failed": 0,
+      "latency_basis": "scheduled",
+      "max_ns": 10682405,
+      "p50_ns": 2073386,
+      "p99_ns": 9087130,
+      "pending": 0,
+      "rejected_backpressure": 0,
+      "rejection_fraction": 0.0,
+      "scheduled": 10000,
+      "target_rate": 41198
+    }
+  ],
+  "adaptive": [
+    {
+      "block": {
+        "admission": {
+          "battery": {
+            "charge_counter": 1713836,
+            "current": -944000,
+            "current_average": -1330,
+            "cycle": 0,
+            "health": "GOOD",
+            "level": 45,
+            "percentage": 45,
+            "plugged": "UNPLUGGED",
+            "present": true,
+            "scale": 100,
+            "status": "DISCHARGING",
+            "technology": "Li-ion",
+            "temperature": 32.2,
+            "voltage": 3676
+          },
+          "decision": "ADMIT",
+          "gates": {
+            "battery_ge_20_or_charging": true,
+            "battery_temp_le_40": true,
+            "headroom_lt_0_9": true,
+            "mem_available_ge_1500mib": true,
+            "sample_fresh": true,
+            "storage_ge_2gib": true,
+            "telemetry_complete": true,
+            "thermal_status_eq_0": true
+          },
+          "max_sample_age_s": 15.0,
+          "memory": {
+            "MemAvailable_kb": 2063284,
+            "MemTotal_kb": 7373748
+          },
+          "probe_interval_guard_s": 10.5,
+          "reasons": [],
+          "sample_age_s": 6.861359956001252,
+          "schema": "ksr2.admission/v1",
+          "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+          "storage_free_bytes": 27778285568,
+          "thermal": {
+            "battery_temp_tenths": -1,
+            "headroom_10s": 0.843333,
+            "memavailable_kb": 2060772,
+            "source": "NDK_AThermal(dlopen)+sysfs",
+            "thermal_status": 0
+          },
+          "ts_mono": 24951.173132999,
+          "ts_utc": "2026-12-09T20:27:25Z"
+        },
+        "batch_size": 256,
+        "command": "<ksr2-workspace>/build/ksr2 run --db <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r10/db.sqlite --workers 4 --ops 10000 --batch 256 --seed 5427772351909546318 --mode group --lease-ms 5000 --authority-timeout-ms 60000 --out <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r10/run.json --run-id E6-C-w4-b256-r10 --engine async --wal-autockpt 0 --rate 37616 --reject-after-us 50000 --wal-max-bytes 1073741824 --variant C",
+        "confirmed": 10000,
+        "controlled_stop": false,
+        "db_retained": false,
+        "db_sha256": "f9dcf68c68bfbb1f4e9695317740f3c79f2b516b49524b2eef8de9d994e747b8",
+        "engine": {
+          "authority": {
+            "authority_lost": false,
+            "losses": 0,
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewal_policy_ok": true,
+            "renewals": 0
+          },
+          "authority_acquisitions": 1,
+          "authority_lost_rejects": 0,
+          "batch_size": 256,
+          "batches": 164,
+          "busy": {
+            "app_retries": 0,
+            "budget_exceeded": 0,
+            "callbacks": 0,
+            "returns": {
+              "busy": 0,
+              "busy_snapshot": 0,
+              "other": 0
+            },
+            "wait_ns": 0
+          },
+          "busy_waits": 0,
+          "checkpoint_ms": 21,
+          "config": {
+            "busy_budget_ms": 5000,
+            "busy_cumulative_ms": 120000,
+            "busy_max_callbacks": 5000,
+            "synchronous_full": true,
+            "vfs_profile": false,
+            "wal_autocheckpoint": 0,
+            "wal_max_bytes": 1073741824,
+            "wal_mode": true
+          },
+          "cpu": {
+            "pct": 105.63,
+            "sys_us": 95208,
+            "user_us": 188194
+          },
+          "engine": "async",
+          "engine_version": "1.1.0",
+          "error": "",
+          "fence_rejections": 0,
+          "integrity": "ok",
+          "latency_ns": {
+            "max": 12198360,
+            "mean": 3827293.4,
+            "p50": 2940367,
+            "p95": 9245634,
+            "p99": 11133128,
+            "samples": 10000
+          },
+          "lean": false,
+          "lease_expiry_rejects": 0,
+          "lease_ms": 5000,
+          "maxrss_kb": 31200,
+          "mode": "group",
+          "ops_admitted": 10000,
+          "ops_committed": 10000,
+          "ops_duplicates": 0,
+          "ops_indeterminate": 0,
+          "ops_not_admitted": 0,
+          "ops_not_committed": 0,
+          "ops_rejected_backpressure": 0,
+          "ops_target": 10000,
+          "physical_tx": 164,
+          "pipeline": {
+            "alloc_bytes": 693392,
+            "alloc_calls": 33,
+            "alloc_delta_loop": 0,
+            "credits_per_producer": 64,
+            "max_inflight": 183,
+            "ring_capacity": 512,
+            "total_credits": 256,
+            "zero_alloc_observed": true
+          },
+          "queue_wait_ns": {
+            "max": 8358308,
+            "p50": 898270,
+            "p95": 3087615,
+            "p99": 6293692,
+            "samples": 10000
+          },
+          "rc": 0,
+          "resources": 16,
+          "retries": 0,
+          "run_id": "E6-C-w4-b256-r10",
+          "rusage": {
+            "nivcsw": 225,
+            "nvcsw": 7528
+          },
+          "schema": "ksr2.run/v1",
+          "seed": 5427772351909546318,
+          "sqlite_tx_per_s": 614.978,
+          "sqlite_tx_total": 165,
+          "stages_ns": {
+            "backpressure": {
+              "max": 7344130,
+              "mean": 618891.7,
+              "p50": 81175,
+              "p95": 3455635,
+              "p99": 5258478,
+              "samples": 10000
+            },
+            "commit": {
+              "max": 8357576,
+              "mean": 2039794.9,
+              "p50": 1725000,
+              "p95": 3982807,
+              "p99": 8357576,
+              "samples": 10000
+            },
+            "delivery": {
+              "max": 6148615,
+              "mean": 1725738.9,
+              "p50": 1497846,
+              "p95": 4343116,
+              "p99": 5806230,
+              "samples": 10000
+            },
+            "e2e": {
+              "max": 12198360,
+              "mean": 3827293.4,
+              "p50": 2940367,
+              "p95": 9245634,
+              "p99": 11133128,
+              "samples": 10000
+            },
+            "prep": {
+              "max": 4815769,
+              "mean": 3158.8,
+              "p50": 884,
+              "p95": 6423,
+              "p99": 9347,
+              "samples": 10000
+            },
+            "queue_wait": {
+              "max": 8358308,
+              "mean": 1165361.7,
+              "p50": 898270,
+              "p95": 3087615,
+              "p99": 6293692,
+              "samples": 10000
+            }
+          },
+          "state_digest": "e2f6e629ae237c7e21cb8155067dcb6595b5f6211e62396699995dd922d277e1",
+          "status": 0,
+          "throughput_ops_s": 37271.406,
+          "throughput_tx_s": 611.251,
+          "variant": "C",
+          "vfs": {
+            "db_xsync_calls": 0,
+            "db_xsync_errors": 0,
+            "db_xwrite_bytes": 0,
+            "db_xwrite_calls": 0,
+            "db_xwrite_errors": 0,
+            "db_xwrite_requested_bytes": 0,
+            "physical_nand_writes": "NOT_OBSERVED",
+            "registered": false,
+            "wal_write_amplification": "computed_by_harness",
+            "wal_xsync_calls": 0,
+            "wal_xsync_errors": 0,
+            "wal_xwrite_bytes": 0,
+            "wal_xwrite_calls": 0,
+            "wal_xwrite_errors": 0,
+            "wal_xwrite_requested_bytes": 0
+          },
+          "vmhwm_kb": 10156,
+          "wal": {
+            "admin_wal_bytes": 15874392,
+            "autocheckpoint": 0,
+            "checkpoint_complete": true,
+            "committed_frame_growth": 3853,
+            "external_writes": 0,
+            "frame_bytes": 4120,
+            "frames_current": 1,
+            "frames_peak": 3853,
+            "generation_verified": true,
+            "hook_calls": 168,
+            "installed": true,
+            "max_bytes": 1073741824,
+            "page_size": 4096,
+            "stop_triggered": false
+          },
+          "window": {
+            "integral_ops_per_s": 32640.919,
+            "latency_basis": "scheduled",
+            "t_close_ns": 24958391172186,
+            "t_window_start_ns": 24958084808263,
+            "wall_ns": 268302192,
+            "window_s": 0.306363923
+          },
+          "worker_id": 0,
+          "workers": 4
+        },
+        "experiment": "E6",
+        "init_rc": 0,
+        "killed": false,
+        "level": 4,
+        "mode": "group",
+        "ops_target": 10000,
+        "rc": 0,
+        "replicate": 10,
+        "schema": "ksr2.block/v1",
+        "seed": 5427772351909546318,
+        "status": "VERIFIED",
+        "status_code": 0,
+        "t_close_mono": 24958.420765763,
+        "t_integral_ops_s": 28289.45112336505,
+        "t_start_mono": 24958.067277109,
+        "trace": null,
+        "variant": "C",
+        "variant_label": "v1.1-C async FIFO single writer + Alignas64 + zero-alloc",
+        "verification": {
+          "_rc": 0,
+          "_stderr": "",
+          "_stdout": "{\"authority_states\": {\"final_state\": \"RELEASED\", \"reacquisitions\": 0, \"releases\": 1, \"renewals\": 0, \"status\": \"ok\", \"transitions\": 3}, \"checks\": {\"authority_states\": \"ok\", \"classification\": \"ok\", \"fencing\": \"ok\", \"integrity\": \"ok\", \"replay\": \"ok\", \"runs\": \"ok\", \"transactions\": \"ok\", \"workload\": \"ok\"}, \"classification\": {\"COMMITTED_WITHOUT_ACK\": 10000, \"NOT_COMMITTED\": 0, \"NOT_STARTED\": 0}, \"counts\": {\"authority_acquisitions\": 1, \"history\": 10000, \"operations\": 10000, \"transactions\": 164}, \"expected_ops\": 10000, \"fence_tokens\": 1, \"initial_balance\": 1000000, \"missing_ops\": 0, \"observed_ops\": 10000, \"ops_root\": \"9949e5e941c19c62bf6a6f43ffcfa23d8bae99c00e33ee8d7851f799ee93df1d\", \"resources\": 16, \"schema\": \"ksr2.verification/v1\", \"schema_version\": 2, \"semantic_digest\": \"be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3\", \"source\": \"<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r10/db.sqlite\", \"source_sha256\": {\"\": \"f9dcf68c68bfbb1f4e9695317740f3c79f2b516b49524b2eef8de9d994e747b8\"}, \"state_digest\": \"e2f6e629ae237c7e21cb8155067dcb6595b5f6211e62396699995dd922d277e1\", \"status\": \"VERIFIED\", \"transactions\": 164}\n",
+          "authority_states": {
+            "final_state": "RELEASED",
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewals": 0,
+            "status": "ok",
+            "transitions": 3
+          },
+          "checks": {
+            "authority_states": "ok",
+            "classification": "ok",
+            "fencing": "ok",
+            "integrity": "ok",
+            "replay": "ok",
+            "runs": "ok",
+            "transactions": "ok",
+            "workload": "ok"
+          },
+          "classification": {
+            "COMMITTED_WITHOUT_ACK": 10000,
+            "NOT_COMMITTED": 0,
+            "NOT_STARTED": 0
+          },
+          "counts": {
+            "authority_acquisitions": 1,
+            "history": 10000,
+            "operations": 10000,
+            "transactions": 164
+          },
+          "expected_ops": 10000,
+          "fence_tokens": 1,
+          "initial_balance": 1000000,
+          "missing_ops": 0,
+          "observed_ops": 10000,
+          "ops_root": "9949e5e941c19c62bf6a6f43ffcfa23d8bae99c00e33ee8d7851f799ee93df1d",
+          "resources": 16,
+          "schema": "ksr2.verification/v1",
+          "schema_version": 2,
+          "semantic_digest": "be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3",
+          "source": "<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r10/db.sqlite",
+          "source_sha256": {
+            "": "f9dcf68c68bfbb1f4e9695317740f3c79f2b516b49524b2eef8de9d994e747b8"
+          },
+          "state_digest": "e2f6e629ae237c7e21cb8155067dcb6595b5f6211e62396699995dd922d277e1",
+          "status": "VERIFIED",
+          "transactions": 164
+        },
+        "verified": true,
+        "wall_s": 0.35348865400010254,
+        "warmup": null
+      },
+      "knee": 35825,
+      "target_rate": 37616
+    },
+    {
+      "block": {
+        "admission": {
+          "battery": {
+            "charge_counter": 1713836,
+            "current": -944000,
+            "current_average": -1330,
+            "cycle": 0,
+            "health": "GOOD",
+            "level": 45,
+            "percentage": 45,
+            "plugged": "UNPLUGGED",
+            "present": true,
+            "scale": 100,
+            "status": "DISCHARGING",
+            "technology": "Li-ion",
+            "temperature": 32.2,
+            "voltage": 3676
+          },
+          "decision": "ADMIT",
+          "gates": {
+            "battery_ge_20_or_charging": true,
+            "battery_temp_le_40": true,
+            "headroom_lt_0_9": true,
+            "mem_available_ge_1500mib": true,
+            "sample_fresh": true,
+            "storage_ge_2gib": true,
+            "telemetry_complete": true,
+            "thermal_status_eq_0": true
+          },
+          "max_sample_age_s": 15.0,
+          "memory": {
+            "MemAvailable_kb": 2063284,
+            "MemTotal_kb": 7373748
+          },
+          "probe_interval_guard_s": 10.5,
+          "reasons": [],
+          "sample_age_s": 7.92063133999909,
+          "schema": "ksr2.admission/v1",
+          "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+          "storage_free_bytes": 27778285568,
+          "thermal": {
+            "battery_temp_tenths": -1,
+            "headroom_10s": 0.843333,
+            "memavailable_kb": 2060772,
+            "source": "NDK_AThermal(dlopen)+sysfs",
+            "thermal_status": 0
+          },
+          "ts_mono": 24951.173132999,
+          "ts_utc": "2026-12-09T20:27:25Z"
+        },
+        "batch_size": 256,
+        "command": "<ksr2-workspace>/build/ksr2 run --db <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r11/db.sqlite --workers 4 --ops 10000 --batch 256 --seed 5427772351909546318 --mode group --lease-ms 5000 --authority-timeout-ms 60000 --out <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r11/run.json --run-id E6-C-w4-b256-r11 --engine async --wal-autockpt 0 --rate 41198 --reject-after-us 50000 --wal-max-bytes 1073741824 --variant C",
+        "confirmed": 10000,
+        "controlled_stop": false,
+        "db_retained": false,
+        "db_sha256": "074c05f5e8052f8f5b622eaa5b402a2e964074317dded5bcdb6fec86e6171b13",
+        "engine": {
+          "authority": {
+            "authority_lost": false,
+            "losses": 0,
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewal_policy_ok": true,
+            "renewals": 0
+          },
+          "authority_acquisitions": 1,
+          "authority_lost_rejects": 0,
+          "batch_size": 256,
+          "batches": 203,
+          "busy": {
+            "app_retries": 0,
+            "budget_exceeded": 0,
+            "callbacks": 0,
+            "returns": {
+              "busy": 0,
+              "busy_snapshot": 0,
+              "other": 0
+            },
+            "wait_ns": 0
+          },
+          "busy_waits": 0,
+          "checkpoint_ms": 22,
+          "config": {
+            "busy_budget_ms": 5000,
+            "busy_cumulative_ms": 120000,
+            "busy_max_callbacks": 5000,
+            "synchronous_full": true,
+            "vfs_profile": false,
+            "wal_autocheckpoint": 0,
+            "wal_max_bytes": 1073741824,
+            "wal_mode": true
+          },
+          "cpu": {
+            "pct": 107.32,
+            "sys_us": 94151,
+            "user_us": 168318
+          },
+          "engine": "async",
+          "engine_version": "1.1.0",
+          "error": "",
+          "fence_rejections": 0,
+          "integrity": "ok",
+          "latency_ns": {
+            "max": 10682405,
+            "mean": 2721138.8,
+            "p50": 2073386,
+            "p95": 6798721,
+            "p99": 9087130,
+            "samples": 10000
+          },
+          "lean": false,
+          "lease_expiry_rejects": 0,
+          "lease_ms": 5000,
+          "maxrss_kb": 31200,
+          "mode": "group",
+          "ops_admitted": 10000,
+          "ops_committed": 10000,
+          "ops_duplicates": 0,
+          "ops_indeterminate": 0,
+          "ops_not_admitted": 0,
+          "ops_not_committed": 0,
+          "ops_rejected_backpressure": 0,
+          "ops_target": 10000,
+          "physical_tx": 203,
+          "pipeline": {
+            "alloc_bytes": 693392,
+            "alloc_calls": 33,
+            "alloc_delta_loop": 0,
+            "credits_per_producer": 64,
+            "max_inflight": 175,
+            "ring_capacity": 512,
+            "total_credits": 256,
+            "zero_alloc_observed": true
+          },
+          "queue_wait_ns": {
+            "max": 7417347,
+            "p50": 606885,
+            "p95": 2140846,
+            "p99": 5066616,
+            "samples": 10000
+          },
+          "rc": 0,
+          "resources": 16,
+          "retries": 0,
+          "run_id": "E6-C-w4-b256-r11",
+          "rusage": {
+            "nivcsw": 258,
+            "nvcsw": 7487
+          },
+          "schema": "ksr2.run/v1",
+          "seed": 5427772351909546318,
+          "sqlite_tx_per_s": 834.156,
+          "sqlite_tx_total": 204,
+          "stages_ns": {
+            "backpressure": {
+              "max": 7806867,
+              "mean": 439577.0,
+              "p50": 77395,
+              "p95": 2569125,
+              "p99": 4332034,
+              "samples": 10000
+            },
+            "commit": {
+              "max": 7419000,
+              "mean": 1492704.7,
+              "p50": 1231231,
+              "p95": 2832539,
+              "p99": 3351885,
+              "samples": 10000
+            },
+            "delivery": {
+              "max": 6966153,
+              "mean": 1955203.7,
+              "p50": 1782385,
+              "p95": 4448346,
+              "p99": 5290615,
+              "samples": 10000
+            },
+            "e2e": {
+              "max": 10682405,
+              "mean": 2721138.8,
+              "p50": 2073386,
+              "p95": 6798721,
+              "p99": 9087130,
+              "samples": 10000
+            },
+            "prep": {
+              "max": 375731,
+              "mean": 1969.9,
+              "p50": 1193,
+              "p95": 4154,
+              "p99": 12115,
+              "samples": 10000
+            },
+            "queue_wait": {
+              "max": 7417347,
+              "mean": 786818.4,
+              "p50": 606885,
+              "p95": 2140846,
+              "p99": 5066616,
+              "samples": 10000
+            }
+          },
+          "state_digest": "283a6f83e403d2b02d6ea2173dc18c29a958e62a804e3c6dd606ff94aa698dd7",
+          "status": 0,
+          "throughput_ops_s": 40890.012,
+          "throughput_tx_s": 830.067,
+          "variant": "C",
+          "vfs": {
+            "db_xsync_calls": 0,
+            "db_xsync_errors": 0,
+            "db_xwrite_bytes": 0,
+            "db_xwrite_calls": 0,
+            "db_xwrite_errors": 0,
+            "db_xwrite_requested_bytes": 0,
+            "physical_nand_writes": "NOT_OBSERVED",
+            "registered": false,
+            "wal_write_amplification": "computed_by_harness",
+            "wal_xsync_calls": 0,
+            "wal_xsync_errors": 0,
+            "wal_xwrite_bytes": 0,
+            "wal_xwrite_calls": 0,
+            "wal_xwrite_errors": 0,
+            "wal_xwrite_requested_bytes": 0
+          },
+          "vmhwm_kb": 10208,
+          "wal": {
+            "admin_wal_bytes": 18721312,
+            "autocheckpoint": 0,
+            "checkpoint_complete": true,
+            "committed_frame_growth": 4544,
+            "external_writes": 0,
+            "frame_bytes": 4120,
+            "frames_current": 1,
+            "frames_peak": 4544,
+            "generation_verified": true,
+            "hook_calls": 207,
+            "installed": true,
+            "max_bytes": 1073741824,
+            "page_size": 4096,
+            "stop_triggered": false
+          },
+          "window": {
+            "integral_ops_per_s": 34451.848,
+            "latency_basis": "scheduled",
+            "t_close_ns": 24959433935377,
+            "t_window_start_ns": 24959143675185,
+            "wall_ns": 244558499,
+            "window_s": 0.290260192
+          },
+          "worker_id": 0,
+          "workers": 4
+        },
+        "experiment": "E6",
+        "init_rc": 0,
+        "killed": false,
+        "level": 4,
+        "mode": "group",
+        "ops_target": 10000,
+        "rc": 0,
+        "replicate": 11,
+        "schema": "ksr2.block/v1",
+        "seed": 5427772351909546318,
+        "status": "VERIFIED",
+        "status_code": 0,
+        "t_close_mono": 24959.477000377,
+        "t_integral_ops_s": 28305.943728632126,
+        "t_start_mono": 24959.123717685,
+        "trace": null,
+        "variant": "C",
+        "variant_label": "v1.1-C async FIFO single writer + Alignas64 + zero-alloc",
+        "verification": {
+          "_rc": 0,
+          "_stderr": "",
+          "_stdout": "{\"authority_states\": {\"final_state\": \"RELEASED\", \"reacquisitions\": 0, \"releases\": 1, \"renewals\": 0, \"status\": \"ok\", \"transitions\": 3}, \"checks\": {\"authority_states\": \"ok\", \"classification\": \"ok\", \"fencing\": \"ok\", \"integrity\": \"ok\", \"replay\": \"ok\", \"runs\": \"ok\", \"transactions\": \"ok\", \"workload\": \"ok\"}, \"classification\": {\"COMMITTED_WITHOUT_ACK\": 10000, \"NOT_COMMITTED\": 0, \"NOT_STARTED\": 0}, \"counts\": {\"authority_acquisitions\": 1, \"history\": 10000, \"operations\": 10000, \"transactions\": 203}, \"expected_ops\": 10000, \"fence_tokens\": 1, \"initial_balance\": 1000000, \"missing_ops\": 0, \"observed_ops\": 10000, \"ops_root\": \"83c2d2c8271f90a7e6c766c38337b77bb66d24d1b3c6eeb1fad1258ab70321af\", \"resources\": 16, \"schema\": \"ksr2.verification/v1\", \"schema_version\": 2, \"semantic_digest\": \"be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3\", \"source\": \"<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r11/db.sqlite\", \"source_sha256\": {\"\": \"074c05f5e8052f8f5b622eaa5b402a2e964074317dded5bcdb6fec86e6171b13\"}, \"state_digest\": \"283a6f83e403d2b02d6ea2173dc18c29a958e62a804e3c6dd606ff94aa698dd7\", \"status\": \"VERIFIED\", \"transactions\": 203}\n",
+          "authority_states": {
+            "final_state": "RELEASED",
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewals": 0,
+            "status": "ok",
+            "transitions": 3
+          },
+          "checks": {
+            "authority_states": "ok",
+            "classification": "ok",
+            "fencing": "ok",
+            "integrity": "ok",
+            "replay": "ok",
+            "runs": "ok",
+            "transactions": "ok",
+            "workload": "ok"
+          },
+          "classification": {
+            "COMMITTED_WITHOUT_ACK": 10000,
+            "NOT_COMMITTED": 0,
+            "NOT_STARTED": 0
+          },
+          "counts": {
+            "authority_acquisitions": 1,
+            "history": 10000,
+            "operations": 10000,
+            "transactions": 203
+          },
+          "expected_ops": 10000,
+          "fence_tokens": 1,
+          "initial_balance": 1000000,
+          "missing_ops": 0,
+          "observed_ops": 10000,
+          "ops_root": "83c2d2c8271f90a7e6c766c38337b77bb66d24d1b3c6eeb1fad1258ab70321af",
+          "resources": 16,
+          "schema": "ksr2.verification/v1",
+          "schema_version": 2,
+          "semantic_digest": "be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3",
+          "source": "<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r11/db.sqlite",
+          "source_sha256": {
+            "": "074c05f5e8052f8f5b622eaa5b402a2e964074317dded5bcdb6fec86e6171b13"
+          },
+          "state_digest": "283a6f83e403d2b02d6ea2173dc18c29a958e62a804e3c6dd606ff94aa698dd7",
+          "status": "VERIFIED",
+          "transactions": 203
+        },
+        "verified": true,
+        "wall_s": 0.3532826919981744,
+        "warmup": null
+      },
+      "knee": 35825,
+      "target_rate": 41198
+    }
+  ],
+  "capacity": {
+    "block": {
+      "admission": {
+        "battery": {
+          "charge_counter": 1728804,
+          "current": -1175,
+          "current_average": -1412,
+          "cycle": 0,
+          "health": "GOOD",
+          "level": 45,
+          "percentage": 45,
+          "plugged": "UNPLUGGED",
+          "present": true,
+          "scale": 100,
+          "status": "DISCHARGING",
+          "technology": "Li-ion",
+          "temperature": 32.2,
+          "voltage": 3676
+        },
+        "decision": "ADMIT",
+        "gates": {
+          "battery_ge_20_or_charging": true,
+          "battery_temp_le_40": true,
+          "headroom_lt_0_9": true,
+          "mem_available_ge_1500mib": true,
+          "sample_fresh": true,
+          "storage_ge_2gib": true,
+          "telemetry_complete": true,
+          "thermal_status_eq_0": true
+        },
+        "max_sample_age_s": 15.0,
+        "memory": {
+          "MemAvailable_kb": 2079668,
+          "MemTotal_kb": 7373748
+        },
+        "probe_interval_guard_s": 10.5,
+        "reasons": [],
+        "sample_age_s": 13.81031114399957,
+        "schema": "ksr2.admission/v1",
+        "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+        "storage_free_bytes": 27820695552,
+        "thermal": {
+          "battery_temp_tenths": -1,
+          "headroom_10s": 0.846667,
+          "memavailable_kb": 2056544,
+          "source": "NDK_AThermal(dlopen)+sysfs",
+          "thermal_status": 0
+        },
+        "ts_mono": 24934.703646626,
+        "ts_utc": "2026-12-09T20:27:09Z"
+      },
+      "batch_size": 256,
+      "command": "<ksr2-workspace>/build/ksr2 run --db <ksr2-workspace>/results/experiments/blocks/E6-capacity-C-w4-b256-r0/db.sqlite --workers 4 --ops 20000 --batch 256 --seed 5427772351909546318 --mode group --lease-ms 5000 --authority-timeout-ms 60000 --out <ksr2-workspace>/results/experiments/blocks/E6-capacity-C-w4-b256-r0/run.json --run-id E6-capacity-C-w4-b256-r0 --engine async --wal-autockpt 0 --wal-max-bytes 1073741824 --variant C",
+      "confirmed": 20000,
+      "controlled_stop": false,
+      "db_retained": false,
+      "db_sha256": "1cf37209fe9916ee67a8f1a6da3922b87e3d8884fdabe22cfecb2720734c8f8a",
+      "engine": {
+        "authority": {
+          "authority_lost": false,
+          "losses": 0,
+          "reacquisitions": 0,
+          "releases": 1,
+          "renewal_policy_ok": true,
+          "renewals": 0
+        },
+        "authority_acquisitions": 1,
+        "authority_lost_rejects": 0,
+        "batch_size": 256,
+        "batches": 159,
+        "busy": {
+          "app_retries": 0,
+          "budget_exceeded": 0,
+          "callbacks": 0,
+          "returns": {
+            "busy": 0,
+            "busy_snapshot": 0,
+            "other": 0
+          },
+          "wait_ns": 0
+        },
+        "busy_waits": 0,
+        "checkpoint_ms": 42,
+        "config": {
+          "busy_budget_ms": 5000,
+          "busy_cumulative_ms": 120000,
+          "busy_max_callbacks": 5000,
+          "synchronous_full": true,
+          "vfs_profile": false,
+          "wal_autocheckpoint": 0,
+          "wal_max_bytes": 1073741824,
+          "wal_mode": true
+        },
+        "cpu": {
+          "pct": 111.74,
+          "sys_us": 128239,
+          "user_us": 299474
+        },
+        "engine": "async",
+        "engine_version": "1.1.0",
+        "error": "",
+        "fence_rejections": 0,
+        "integrity": "ok",
+        "latency_ns": {
+          "max": 7087923,
+          "mean": 4675560.7,
+          "p50": 4646462,
+          "p95": 5199654,
+          "p99": 6521692,
+          "samples": 20000
+        },
+        "lean": false,
+        "lease_expiry_rejects": 0,
+        "lease_ms": 5000,
+        "maxrss_kb": 31200,
+        "mode": "group",
+        "ops_admitted": 20000,
+        "ops_committed": 20000,
+        "ops_duplicates": 0,
+        "ops_indeterminate": 0,
+        "ops_not_admitted": 0,
+        "ops_not_committed": 0,
+        "ops_rejected_backpressure": 0,
+        "ops_target": 20000,
+        "physical_tx": 159,
+        "pipeline": {
+          "alloc_bytes": 1173392,
+          "alloc_calls": 33,
+          "alloc_delta_loop": 0,
+          "credits_per_producer": 64,
+          "max_inflight": 253,
+          "ring_capacity": 512,
+          "total_credits": 256,
+          "zero_alloc_observed": true
+        },
+        "queue_wait_ns": {
+          "max": 4283308,
+          "p50": 1065346,
+          "p95": 3574270,
+          "p99": 3724731,
+          "samples": 20000
+        },
+        "rc": 0,
+        "resources": 16,
+        "retries": 0,
+        "run_id": "E6-capacity-C-w4-b256-r0",
+        "rusage": {
+          "nivcsw": 228,
+          "nvcsw": 15135
+        },
+        "schema": "ksr2.run/v1",
+        "seed": 5427772351909546318,
+        "sqlite_tx_per_s": 418.01,
+        "sqlite_tx_total": 160,
+        "stages_ns": {
+          "backpressure": {
+            "max": 0,
+            "mean": 0.0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "samples": 0
+          },
+          "commit": {
+            "max": 4300731,
+            "mean": 3312370.7,
+            "p50": 3611462,
+            "p95": 4254731,
+            "p99": 4300731,
+            "samples": 20000
+          },
+          "delivery": {
+            "max": 3748616,
+            "mean": 147002.4,
+            "p50": 75000,
+            "p95": 277577,
+            "p99": 3033961,
+            "samples": 20000
+          },
+          "e2e": {
+            "max": 7087923,
+            "mean": 4675560.7,
+            "p50": 4646462,
+            "p95": 5199654,
+            "p99": 6521692,
+            "samples": 20000
+          },
+          "prep": {
+            "max": 3516384,
+            "mean": 1192.5,
+            "p50": 693,
+            "p95": 2116,
+            "p99": 2462,
+            "samples": 20000
+          },
+          "queue_wait": {
+            "max": 4283308,
+            "mean": 1361922.5,
+            "p50": 1065346,
+            "p95": 3574270,
+            "p99": 3724731,
+            "samples": 20000
+          }
+        },
+        "state_digest": "11a8011322d0a23d66eb1e567ab3164e2c806d4e7f1443524e0578d45fcc1e4d",
+        "status": 0,
+        "throughput_ops_s": 52251.192,
+        "throughput_tx_s": 415.397,
+        "variant": "C",
+        "vfs": {
+          "db_xsync_calls": 0,
+          "db_xsync_errors": 0,
+          "db_xwrite_bytes": 0,
+          "db_xwrite_calls": 0,
+          "db_xwrite_errors": 0,
+          "db_xwrite_requested_bytes": 0,
+          "physical_nand_writes": "NOT_OBSERVED",
+          "registered": false,
+          "wal_write_amplification": "computed_by_harness",
+          "wal_xsync_calls": 0,
+          "wal_xsync_errors": 0,
+          "wal_xwrite_bytes": 0,
+          "wal_xwrite_calls": 0,
+          "wal_xwrite_errors": 0,
+          "wal_xwrite_requested_bytes": 0
+        },
+        "vmhwm_kb": 16124,
+        "wal": {
+          "admin_wal_bytes": 23129712,
+          "autocheckpoint": 0,
+          "checkpoint_complete": true,
+          "committed_frame_growth": 5614,
+          "external_writes": 0,
+          "frame_bytes": 4120,
+          "frames_current": 1,
+          "frames_peak": 5614,
+          "generation_verified": true,
+          "hook_calls": 163,
+          "installed": true,
+          "max_bytes": 1073741824,
+          "page_size": 4096,
+          "stop_triggered": false
+        },
+        "window": {
+          "integral_ops_per_s": 43519.313,
+          "latency_basis": "invoke",
+          "t_close_ns": 24949015815616,
+          "t_window_start_ns": 24948556249539,
+          "wall_ns": 382766385,
+          "window_s": 0.459566077
+        },
+        "worker_id": 0,
+        "workers": 4
+      },
+      "experiment": "E6-capacity",
+      "init_rc": 0,
+      "killed": false,
+      "level": 4,
+      "mode": "group",
+      "ops_target": 20000,
+      "rc": 0,
+      "replicate": 0,
+      "schema": "ksr2.block/v1",
+      "seed": 5427772351909546318,
+      "status": "VERIFIED",
+      "status_code": 0,
+      "t_close_mono": 24949.047093885,
+      "t_integral_ops_s": 39806.137977904524,
+      "t_start_mono": 24948.544658808,
+      "trace": null,
+      "variant": "C",
+      "variant_label": "v1.1-C async FIFO single writer + Alignas64 + zero-alloc",
+      "verification": {
+        "_rc": 0,
+        "_stderr": "",
+        "_stdout": "{\"authority_states\": {\"final_state\": \"RELEASED\", \"reacquisitions\": 0, \"releases\": 1, \"renewals\": 0, \"status\": \"ok\", \"transitions\": 3}, \"checks\": {\"authority_states\": \"ok\", \"classification\": \"ok\", \"fencing\": \"ok\", \"integrity\": \"ok\", \"replay\": \"ok\", \"runs\": \"ok\", \"transactions\": \"ok\", \"workload\": \"ok\"}, \"classification\": {}, \"counts\": {\"authority_acquisitions\": 1, \"history\": 20000, \"operations\": 20000, \"transactions\": 159}, \"expected_ops\": 20000, \"fence_tokens\": 1, \"initial_balance\": 1000000, \"missing_ops\": 0, \"observed_ops\": 20000, \"ops_root\": \"c3763b8e0a62dd970242df9bb0a6ed3620a15a6466f9a1f627448f5f88033615\", \"resources\": 16, \"schema\": \"ksr2.verification/v1\", \"schema_version\": 2, \"semantic_digest\": \"d2e173c0b9d7c9f2763bae97f01a9a05fd603d788318cec60068ba5620705983\", \"source\": \"<ksr2-workspace>/results/experiments/blocks/E6-capacity-C-w4-b256-r0/db.sqlite\", \"source_sha256\": {\"\": \"1cf37209fe9916ee67a8f1a6da3922b87e3d8884fdabe22cfecb2720734c8f8a\"}, \"state_digest\": \"11a8011322d0a23d66eb1e567ab3164e2c806d4e7f1443524e0578d45fcc1e4d\", \"status\": \"VERIFIED\", \"transactions\": 159}\n",
+        "authority_states": {
+          "final_state": "RELEASED",
+          "reacquisitions": 0,
+          "releases": 1,
+          "renewals": 0,
+          "status": "ok",
+          "transitions": 3
+        },
+        "checks": {
+          "authority_states": "ok",
+          "classification": "ok",
+          "fencing": "ok",
+          "integrity": "ok",
+          "replay": "ok",
+          "runs": "ok",
+          "transactions": "ok",
+          "workload": "ok"
+        },
+        "classification": {},
+        "counts": {
+          "authority_acquisitions": 1,
+          "history": 20000,
+          "operations": 20000,
+          "transactions": 159
+        },
+        "expected_ops": 20000,
+        "fence_tokens": 1,
+        "initial_balance": 1000000,
+        "missing_ops": 0,
+        "observed_ops": 20000,
+        "ops_root": "c3763b8e0a62dd970242df9bb0a6ed3620a15a6466f9a1f627448f5f88033615",
+        "resources": 16,
+        "schema": "ksr2.verification/v1",
+        "schema_version": 2,
+        "semantic_digest": "d2e173c0b9d7c9f2763bae97f01a9a05fd603d788318cec60068ba5620705983",
+        "source": "<ksr2-workspace>/results/experiments/blocks/E6-capacity-C-w4-b256-r0/db.sqlite",
+        "source_sha256": {
+          "": "1cf37209fe9916ee67a8f1a6da3922b87e3d8884fdabe22cfecb2720734c8f8a"
+        },
+        "state_digest": "11a8011322d0a23d66eb1e567ab3164e2c806d4e7f1443524e0578d45fcc1e4d",
+        "status": "VERIFIED",
+        "transactions": 159
+      },
+      "verified": true,
+      "wall_s": 0.5024350769999728,
+      "warmup": null
+    },
+    "t_integral_ops_s": 39806.137977904524
+  },
+  "experiment": "E6",
+  "little_law": [
+    {
+      "L_little": 8.534435346,
+      "W_p50": 0.000857646,
+      "lambda": 9951.0,
+      "target_rate": 9951
+    },
+    {
+      "L_little": 12.21461,
+      "W_p50": 0.001221461,
+      "lambda": 10000.0,
+      "target_rate": 19903
+    },
+    {
+      "L_little": 12.76925,
+      "W_p50": 0.001276925,
+      "lambda": 10000.0,
+      "target_rate": 29854
+    },
+    {
+      "L_little": 32.47914,
+      "W_p50": 0.003247914,
+      "lambda": 10000.0,
+      "target_rate": 35825
+    },
+    {
+      "L_little": 29.40367,
+      "W_p50": 0.002940367,
+      "lambda": 10000.0,
+      "target_rate": 37616
+    },
+    {
+      "L_little": 20.73386,
+      "W_p50": 0.002073386,
+      "lambda": 10000.0,
+      "target_rate": 41198
+    }
+  ],
+  "note": "Open-loop paced submission; latency is ack - scheduled, so Coordinated Omission is avoided. Bounded backpressure rejects instead of blocking beyond 50 ms.",
+  "rates": [
+    {
+      "block": {
+        "admission": {
+          "battery": {
+            "charge_counter": 1713836,
+            "current": -944000,
+            "current_average": -1330,
+            "cycle": 0,
+            "health": "GOOD",
+            "level": 45,
+            "percentage": 45,
+            "plugged": "UNPLUGGED",
+            "present": true,
+            "scale": 100,
+            "status": "DISCHARGING",
+            "technology": "Li-ion",
+            "temperature": 32.2,
+            "voltage": 3676
+          },
+          "decision": "ADMIT",
+          "gates": {
+            "battery_ge_20_or_charging": true,
+            "battery_temp_le_40": true,
+            "headroom_lt_0_9": true,
+            "mem_available_ge_1500mib": true,
+            "sample_fresh": true,
+            "storage_ge_2gib": true,
+            "telemetry_complete": true,
+            "thermal_status_eq_0": true
+          },
+          "max_sample_age_s": 15.0,
+          "memory": {
+            "MemAvailable_kb": 2063284,
+            "MemTotal_kb": 7373748
+          },
+          "probe_interval_guard_s": 10.5,
+          "reasons": [],
+          "sample_age_s": 0.0011354609996487852,
+          "schema": "ksr2.admission/v1",
+          "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+          "storage_free_bytes": 27778285568,
+          "thermal": {
+            "battery_temp_tenths": -1,
+            "headroom_10s": 0.843333,
+            "memavailable_kb": 2060772,
+            "source": "NDK_AThermal(dlopen)+sysfs",
+            "thermal_status": 0
+          },
+          "ts_mono": 24951.173132999,
+          "ts_utc": "2026-12-09T20:27:25Z"
+        },
+        "batch_size": 256,
+        "command": "<ksr2-workspace>/build/ksr2 run --db <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r0/db.sqlite --workers 4 --ops 10000 --batch 256 --seed 5427772351909546318 --mode group --lease-ms 5000 --authority-timeout-ms 60000 --out <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r0/run.json --run-id E6-C-w4-b256-r0 --engine async --wal-autockpt 0 --rate 9951 --reject-after-us 50000 --wal-max-bytes 1073741824 --variant C",
+        "confirmed": 10000,
+        "controlled_stop": false,
+        "db_retained": false,
+        "db_sha256": "7dd1f8be6deb45fb12bbd83e142a929ce244a7db568e487f945673a5b6099457",
+        "engine": {
+          "authority": {
+            "authority_lost": false,
+            "losses": 0,
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewal_policy_ok": true,
+            "renewals": 0
+          },
+          "authority_acquisitions": 1,
+          "authority_lost_rejects": 0,
+          "batch_size": 256,
+          "batches": 1935,
+          "busy": {
+            "app_retries": 0,
+            "budget_exceeded": 0,
+            "callbacks": 0,
+            "returns": {
+              "busy": 0,
+              "busy_snapshot": 0,
+              "other": 0
+            },
+            "wait_ns": 0
+          },
+          "busy_waits": 0,
+          "checkpoint_ms": 36,
+          "config": {
+            "busy_budget_ms": 5000,
+            "busy_cumulative_ms": 120000,
+            "busy_max_callbacks": 5000,
+            "synchronous_full": true,
+            "vfs_profile": false,
+            "wal_autocheckpoint": 0,
+            "wal_max_bytes": 1073741824,
+            "wal_mode": true
+          },
+          "cpu": {
+            "pct": 74.54,
+            "sys_us": 438756,
+            "user_us": 311279
+          },
+          "engine": "async",
+          "engine_version": "1.1.0",
+          "error": "",
+          "fence_rejections": 0,
+          "integrity": "ok",
+          "latency_ns": {
+            "max": 13070014,
+            "mean": 1004278.4,
+            "p50": 857646,
+            "p95": 1587610,
+            "p99": 4628651,
+            "samples": 10000
+          },
+          "lean": false,
+          "lease_expiry_rejects": 0,
+          "lease_ms": 5000,
+          "maxrss_kb": 31200,
+          "mode": "group",
+          "ops_admitted": 10000,
+          "ops_committed": 10000,
+          "ops_duplicates": 0,
+          "ops_indeterminate": 0,
+          "ops_not_admitted": 0,
+          "ops_not_committed": 0,
+          "ops_rejected_backpressure": 0,
+          "ops_target": 10000,
+          "physical_tx": 1935,
+          "pipeline": {
+            "alloc_bytes": 693392,
+            "alloc_calls": 33,
+            "alloc_delta_loop": 0,
+            "credits_per_producer": 64,
+            "max_inflight": 103,
+            "ring_capacity": 512,
+            "total_credits": 256,
+            "zero_alloc_observed": true
+          },
+          "queue_wait_ns": {
+            "max": 10340193,
+            "p50": 256539,
+            "p95": 599961,
+            "p99": 2015538,
+            "samples": 10000
+          },
+          "rc": 0,
+          "resources": 16,
+          "retries": 0,
+          "run_id": "E6-C-w4-b256-r0",
+          "rusage": {
+            "nivcsw": 2005,
+            "nvcsw": 13658
+          },
+          "schema": "ksr2.run/v1",
+          "seed": 5427772351909546318,
+          "sqlite_tx_per_s": 1924.162,
+          "sqlite_tx_total": 1936,
+          "stages_ns": {
+            "backpressure": {
+              "max": 5133885,
+              "mean": 114404.9,
+              "p50": 74238,
+              "p95": 187433,
+              "p99": 1022846,
+              "samples": 10000
+            },
+            "commit": {
+              "max": 10392231,
+              "mean": 560302.7,
+              "p50": 507193,
+              "p95": 829423,
+              "p99": 2658923,
+              "samples": 10000
+            },
+            "delivery": {
+              "max": 25338615,
+              "mean": 12444136.3,
+              "p50": 12513500,
+              "p95": 23834923,
+              "p99": 24811731,
+              "samples": 10000
+            },
+            "e2e": {
+              "max": 13070014,
+              "mean": 1004278.4,
+              "p50": 857646,
+              "p95": 1587610,
+              "p99": 4628651,
+              "samples": 10000
+            },
+            "prep": {
+              "max": 2671693,
+              "mean": 2495.9,
+              "p50": 962,
+              "p95": 4807,
+              "p99": 10269,
+              "samples": 10000
+            },
+            "queue_wait": {
+              "max": 10340193,
+              "mean": 327009.1,
+              "p50": 256539,
+              "p95": 599961,
+              "p99": 2015538,
+              "samples": 10000
+            }
+          },
+          "state_digest": "1043e728ead9201b65473e3fe293e78e0cf88223729e4e4e5d403f2de8b0e9ec",
+          "status": 0,
+          "throughput_ops_s": 9938.854,
+          "throughput_tx_s": 1923.168,
+          "variant": "C",
+          "vfs": {
+            "db_xsync_calls": 0,
+            "db_xsync_errors": 0,
+            "db_xwrite_bytes": 0,
+            "db_xwrite_calls": 0,
+            "db_xwrite_errors": 0,
+            "db_xwrite_requested_bytes": 0,
+            "physical_nand_writes": "NOT_OBSERVED",
+            "registered": false,
+            "wal_write_amplification": "computed_by_harness",
+            "wal_xsync_calls": 0,
+            "wal_xsync_errors": 0,
+            "wal_xwrite_bytes": 0,
+            "wal_xwrite_calls": 0,
+            "wal_xwrite_errors": 0,
+            "wal_xwrite_requested_bytes": 0
+          },
+          "vmhwm_kb": 10496,
+          "wal": {
+            "admin_wal_bytes": 91694752,
+            "autocheckpoint": 0,
+            "checkpoint_complete": true,
+            "committed_frame_growth": 22256,
+            "external_writes": 0,
+            "frame_bytes": 4120,
+            "frames_current": 1,
+            "frames_peak": 22256,
+            "generation_verified": true,
+            "hook_calls": 1939,
+            "installed": true,
+            "max_bytes": 1073741824,
+            "page_size": 4096,
+            "stop_triggered": false
+          },
+          "window": {
+            "integral_ops_per_s": 9445.878,
+            "latency_basis": "scheduled",
+            "t_close_ns": 24952274603190,
+            "t_window_start_ns": 24951215940306,
+            "wall_ns": 1006152268,
+            "window_s": 1.058662884
+          },
+          "worker_id": 0,
+          "workers": 4
+        },
+        "experiment": "E6",
+        "init_rc": 0,
+        "killed": false,
+        "level": 4,
+        "mode": "group",
+        "ops_target": 10000,
+        "rc": 0,
+        "replicate": 0,
+        "schema": "ksr2.block/v1",
+        "seed": 5427772351909546318,
+        "status": "VERIFIED",
+        "status_code": 0,
+        "t_close_mono": 24952.349362844,
+        "t_integral_ops_s": 8646.818768662844,
+        "t_start_mono": 24951.192868153,
+        "trace": null,
+        "variant": "C",
+        "variant_label": "v1.1-C async FIFO single writer + Alignas64 + zero-alloc",
+        "verification": {
+          "_rc": 0,
+          "_stderr": "",
+          "_stdout": "{\"authority_states\": {\"final_state\": \"RELEASED\", \"reacquisitions\": 0, \"releases\": 1, \"renewals\": 0, \"status\": \"ok\", \"transitions\": 3}, \"checks\": {\"authority_states\": \"ok\", \"classification\": \"ok\", \"fencing\": \"ok\", \"integrity\": \"ok\", \"replay\": \"ok\", \"runs\": \"ok\", \"transactions\": \"ok\", \"workload\": \"ok\"}, \"classification\": {\"COMMITTED_WITHOUT_ACK\": 10000, \"NOT_COMMITTED\": 0, \"NOT_STARTED\": 0}, \"counts\": {\"authority_acquisitions\": 1, \"history\": 10000, \"operations\": 10000, \"transactions\": 1935}, \"expected_ops\": 10000, \"fence_tokens\": 1, \"initial_balance\": 1000000, \"missing_ops\": 0, \"observed_ops\": 10000, \"ops_root\": \"d379ceed8802f55521a3b50abc10c3d910556c5ba33111cd69ede8b0ec497665\", \"resources\": 16, \"schema\": \"ksr2.verification/v1\", \"schema_version\": 2, \"semantic_digest\": \"be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3\", \"source\": \"<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r0/db.sqlite\", \"source_sha256\": {\"\": \"7dd1f8be6deb45fb12bbd83e142a929ce244a7db568e487f945673a5b6099457\"}, \"state_digest\": \"1043e728ead9201b65473e3fe293e78e0cf88223729e4e4e5d403f2de8b0e9ec\", \"status\": \"VERIFIED\", \"transactions\": 1935}\n",
+          "authority_states": {
+            "final_state": "RELEASED",
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewals": 0,
+            "status": "ok",
+            "transitions": 3
+          },
+          "checks": {
+            "authority_states": "ok",
+            "classification": "ok",
+            "fencing": "ok",
+            "integrity": "ok",
+            "replay": "ok",
+            "runs": "ok",
+            "transactions": "ok",
+            "workload": "ok"
+          },
+          "classification": {
+            "COMMITTED_WITHOUT_ACK": 10000,
+            "NOT_COMMITTED": 0,
+            "NOT_STARTED": 0
+          },
+          "counts": {
+            "authority_acquisitions": 1,
+            "history": 10000,
+            "operations": 10000,
+            "transactions": 1935
+          },
+          "expected_ops": 10000,
+          "fence_tokens": 1,
+          "initial_balance": 1000000,
+          "missing_ops": 0,
+          "observed_ops": 10000,
+          "ops_root": "d379ceed8802f55521a3b50abc10c3d910556c5ba33111cd69ede8b0ec497665",
+          "resources": 16,
+          "schema": "ksr2.verification/v1",
+          "schema_version": 2,
+          "semantic_digest": "be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3",
+          "source": "<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r0/db.sqlite",
+          "source_sha256": {
+            "": "7dd1f8be6deb45fb12bbd83e142a929ce244a7db568e487f945673a5b6099457"
+          },
+          "state_digest": "1043e728ead9201b65473e3fe293e78e0cf88223729e4e4e5d403f2de8b0e9ec",
+          "status": "VERIFIED",
+          "transactions": 1935
+        },
+        "verified": true,
+        "wall_s": 1.1564946910002618,
+        "warmup": null
+      },
+      "fraction_of_capacity": 0.25,
+      "target_rate": 9951
+    },
+    {
+      "block": {
+        "admission": {
+          "battery": {
+            "charge_counter": 1713836,
+            "current": -944000,
+            "current_average": -1330,
+            "cycle": 0,
+            "health": "GOOD",
+            "level": 45,
+            "percentage": 45,
+            "plugged": "UNPLUGGED",
+            "present": true,
+            "scale": 100,
+            "status": "DISCHARGING",
+            "technology": "Li-ion",
+            "temperature": 32.2,
+            "voltage": 3676
+          },
+          "decision": "ADMIT",
+          "gates": {
+            "battery_ge_20_or_charging": true,
+            "battery_temp_le_40": true,
+            "headroom_lt_0_9": true,
+            "mem_available_ge_1500mib": true,
+            "sample_fresh": true,
+            "storage_ge_2gib": true,
+            "telemetry_complete": true,
+            "thermal_status_eq_0": true
+          },
+          "max_sample_age_s": 15.0,
+          "memory": {
+            "MemAvailable_kb": 2063284,
+            "MemTotal_kb": 7373748
+          },
+          "probe_interval_guard_s": 10.5,
+          "reasons": [],
+          "sample_age_s": 2.771578612999292,
+          "schema": "ksr2.admission/v1",
+          "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+          "storage_free_bytes": 27778285568,
+          "thermal": {
+            "battery_temp_tenths": -1,
+            "headroom_10s": 0.843333,
+            "memavailable_kb": 2060772,
+            "source": "NDK_AThermal(dlopen)+sysfs",
+            "thermal_status": 0
+          },
+          "ts_mono": 24951.173132999,
+          "ts_utc": "2026-12-09T20:27:25Z"
+        },
+        "batch_size": 256,
+        "command": "<ksr2-workspace>/build/ksr2 run --db <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r1/db.sqlite --workers 4 --ops 10000 --batch 256 --seed 5427772351909546318 --mode group --lease-ms 5000 --authority-timeout-ms 60000 --out <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r1/run.json --run-id E6-C-w4-b256-r1 --engine async --wal-autockpt 0 --rate 19903 --reject-after-us 50000 --wal-max-bytes 1073741824 --variant C",
+        "confirmed": 10000,
+        "controlled_stop": false,
+        "db_retained": false,
+        "db_sha256": "b8c445d450d82319c5886f87ab3e47c632357d0873c4e1532e0a27453500afde",
+        "engine": {
+          "authority": {
+            "authority_lost": false,
+            "losses": 0,
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewal_policy_ok": true,
+            "renewals": 0
+          },
+          "authority_acquisitions": 1,
+          "authority_lost_rejects": 0,
+          "batch_size": 256,
+          "batches": 685,
+          "busy": {
+            "app_retries": 0,
+            "budget_exceeded": 0,
+            "callbacks": 0,
+            "returns": {
+              "busy": 0,
+              "busy_snapshot": 0,
+              "other": 0
+            },
+            "wait_ns": 0
+          },
+          "busy_waits": 0,
+          "checkpoint_ms": 48,
+          "config": {
+            "busy_budget_ms": 5000,
+            "busy_cumulative_ms": 120000,
+            "busy_max_callbacks": 5000,
+            "synchronous_full": true,
+            "vfs_profile": false,
+            "wal_autocheckpoint": 0,
+            "wal_max_bytes": 1073741824,
+            "wal_mode": true
+          },
+          "cpu": {
+            "pct": 93.86,
+            "sys_us": 241186,
+            "user_us": 231724
+          },
+          "engine": "async",
+          "engine_version": "1.1.0",
+          "error": "",
+          "fence_rejections": 0,
+          "integrity": "ok",
+          "latency_ns": {
+            "max": 11388979,
+            "mean": 1501033.8,
+            "p50": 1221461,
+            "p95": 3285879,
+            "p99": 6375437,
+            "samples": 10000
+          },
+          "lean": false,
+          "lease_expiry_rejects": 0,
+          "lease_ms": 5000,
+          "maxrss_kb": 31200,
+          "mode": "group",
+          "ops_admitted": 10000,
+          "ops_committed": 10000,
+          "ops_duplicates": 0,
+          "ops_indeterminate": 0,
+          "ops_not_admitted": 0,
+          "ops_not_committed": 0,
+          "ops_rejected_backpressure": 0,
+          "ops_target": 10000,
+          "physical_tx": 685,
+          "pipeline": {
+            "alloc_bytes": 693392,
+            "alloc_calls": 33,
+            "alloc_delta_loop": 0,
+            "credits_per_producer": 64,
+            "max_inflight": 134,
+            "ring_capacity": 512,
+            "total_credits": 256,
+            "zero_alloc_observed": true
+          },
+          "queue_wait_ns": {
+            "max": 6030230,
+            "p50": 366154,
+            "p95": 1065808,
+            "p99": 2704770,
+            "samples": 10000
+          },
+          "rc": 0,
+          "resources": 16,
+          "retries": 0,
+          "run_id": "E6-C-w4-b256-r1",
+          "rusage": {
+            "nivcsw": 815,
+            "nvcsw": 9987
+          },
+          "schema": "ksr2.run/v1",
+          "seed": 5427772351909546318,
+          "sqlite_tx_per_s": 1361.556,
+          "sqlite_tx_total": 686,
+          "stages_ns": {
+            "backpressure": {
+              "max": 6000943,
+              "mean": 212494.8,
+              "p50": 78786,
+              "p95": 1027465,
+              "p99": 2691216,
+              "samples": 10000
+            },
+            "commit": {
+              "max": 6059654,
+              "mean": 829359.7,
+              "p50": 705577,
+              "p95": 1591346,
+              "p99": 2744962,
+              "samples": 10000
+            },
+            "delivery": {
+              "max": 13918500,
+              "mean": 5865793.8,
+              "p50": 5833000,
+              "p95": 11185423,
+              "p99": 11925231,
+              "samples": 10000
+            },
+            "e2e": {
+              "max": 11388979,
+              "mean": 1501033.8,
+              "p50": 1221461,
+              "p95": 3285879,
+              "p99": 6375437,
+              "samples": 10000
+            },
+            "prep": {
+              "max": 4007154,
+              "mean": 4761.9,
+              "p50": 1193,
+              "p95": 9461,
+              "p99": 37230,
+              "samples": 10000
+            },
+            "queue_wait": {
+              "max": 6030230,
+              "mean": 454334.6,
+              "p50": 366154,
+              "p95": 1065808,
+              "p99": 2704770,
+              "samples": 10000
+            }
+          },
+          "state_digest": "6f6a7765e37a271c45b132ef3e62bb7270f7e0a56203ab53e193156bbdb92bc8",
+          "status": 0,
+          "throughput_ops_s": 19847.751,
+          "throughput_tx_s": 1359.571,
+          "variant": "C",
+          "vfs": {
+            "db_xsync_calls": 0,
+            "db_xsync_errors": 0,
+            "db_xwrite_bytes": 0,
+            "db_xwrite_calls": 0,
+            "db_xwrite_errors": 0,
+            "db_xwrite_requested_bytes": 0,
+            "physical_nand_writes": "NOT_OBSERVED",
+            "registered": false,
+            "wal_write_amplification": "computed_by_harness",
+            "wal_xsync_calls": 0,
+            "wal_xsync_errors": 0,
+            "wal_xwrite_bytes": 0,
+            "wal_xwrite_calls": 0,
+            "wal_xwrite_errors": 0,
+            "wal_xwrite_requested_bytes": 0
+          },
+          "vmhwm_kb": 10212,
+          "wal": {
+            "admin_wal_bytes": 43577272,
+            "autocheckpoint": 0,
+            "checkpoint_complete": true,
+            "committed_frame_growth": 10577,
+            "external_writes": 0,
+            "frame_bytes": 4120,
+            "frames_current": 1,
+            "frames_peak": 10577,
+            "generation_verified": true,
+            "hook_calls": 689,
+            "installed": true,
+            "max_bytes": 1073741824,
+            "page_size": 4096,
+            "stop_triggered": false
+          },
+          "window": {
+            "integral_ops_per_s": 17588.26,
+            "latency_basis": "scheduled",
+            "t_close_ns": 24954562085112,
+            "t_window_start_ns": 24953993524035,
+            "wall_ns": 503835423,
+            "window_s": 0.568561077
+          },
+          "worker_id": 0,
+          "workers": 4
+        },
+        "experiment": "E6",
+        "init_rc": 0,
+        "killed": false,
+        "level": 4,
+        "mode": "group",
+        "ops_target": 10000,
+        "rc": 0,
+        "replicate": 1,
+        "schema": "ksr2.block/v1",
+        "seed": 5427772351909546318,
+        "status": "VERIFIED",
+        "status_code": 0,
+        "t_close_mono": 24954.630465689,
+        "t_integral_ops_s": 15283.28898909757,
+        "t_start_mono": 24953.976156266,
+        "trace": null,
+        "variant": "C",
+        "variant_label": "v1.1-C async FIFO single writer + Alignas64 + zero-alloc",
+        "verification": {
+          "_rc": 0,
+          "_stderr": "",
+          "_stdout": "{\"authority_states\": {\"final_state\": \"RELEASED\", \"reacquisitions\": 0, \"releases\": 1, \"renewals\": 0, \"status\": \"ok\", \"transitions\": 3}, \"checks\": {\"authority_states\": \"ok\", \"classification\": \"ok\", \"fencing\": \"ok\", \"integrity\": \"ok\", \"replay\": \"ok\", \"runs\": \"ok\", \"transactions\": \"ok\", \"workload\": \"ok\"}, \"classification\": {\"COMMITTED_WITHOUT_ACK\": 10000, \"NOT_COMMITTED\": 0, \"NOT_STARTED\": 0}, \"counts\": {\"authority_acquisitions\": 1, \"history\": 10000, \"operations\": 10000, \"transactions\": 685}, \"expected_ops\": 10000, \"fence_tokens\": 1, \"initial_balance\": 1000000, \"missing_ops\": 0, \"observed_ops\": 10000, \"ops_root\": \"2ba2a8c48978fe02f0cd1a33a8fef42ea407eab9c3d54a0557cc7e18b5b29a09\", \"resources\": 16, \"schema\": \"ksr2.verification/v1\", \"schema_version\": 2, \"semantic_digest\": \"be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3\", \"source\": \"<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r1/db.sqlite\", \"source_sha256\": {\"\": \"b8c445d450d82319c5886f87ab3e47c632357d0873c4e1532e0a27453500afde\"}, \"state_digest\": \"6f6a7765e37a271c45b132ef3e62bb7270f7e0a56203ab53e193156bbdb92bc8\", \"status\": \"VERIFIED\", \"transactions\": 685}\n",
+          "authority_states": {
+            "final_state": "RELEASED",
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewals": 0,
+            "status": "ok",
+            "transitions": 3
+          },
+          "checks": {
+            "authority_states": "ok",
+            "classification": "ok",
+            "fencing": "ok",
+            "integrity": "ok",
+            "replay": "ok",
+            "runs": "ok",
+            "transactions": "ok",
+            "workload": "ok"
+          },
+          "classification": {
+            "COMMITTED_WITHOUT_ACK": 10000,
+            "NOT_COMMITTED": 0,
+            "NOT_STARTED": 0
+          },
+          "counts": {
+            "authority_acquisitions": 1,
+            "history": 10000,
+            "operations": 10000,
+            "transactions": 685
+          },
+          "expected_ops": 10000,
+          "fence_tokens": 1,
+          "initial_balance": 1000000,
+          "missing_ops": 0,
+          "observed_ops": 10000,
+          "ops_root": "2ba2a8c48978fe02f0cd1a33a8fef42ea407eab9c3d54a0557cc7e18b5b29a09",
+          "resources": 16,
+          "schema": "ksr2.verification/v1",
+          "schema_version": 2,
+          "semantic_digest": "be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3",
+          "source": "<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r1/db.sqlite",
+          "source_sha256": {
+            "": "b8c445d450d82319c5886f87ab3e47c632357d0873c4e1532e0a27453500afde"
+          },
+          "state_digest": "6f6a7765e37a271c45b132ef3e62bb7270f7e0a56203ab53e193156bbdb92bc8",
+          "status": "VERIFIED",
+          "transactions": 685
+        },
+        "verified": true,
+        "wall_s": 0.6543094230000861,
+        "warmup": null
+      },
+      "fraction_of_capacity": 0.5,
+      "target_rate": 19903
+    },
+    {
+      "block": {
+        "admission": {
+          "battery": {
+            "charge_counter": 1713836,
+            "current": -944000,
+            "current_average": -1330,
+            "cycle": 0,
+            "health": "GOOD",
+            "level": 45,
+            "percentage": 45,
+            "plugged": "UNPLUGGED",
+            "present": true,
+            "scale": 100,
+            "status": "DISCHARGING",
+            "technology": "Li-ion",
+            "temperature": 32.2,
+            "voltage": 3676
+          },
+          "decision": "ADMIT",
+          "gates": {
+            "battery_ge_20_or_charging": true,
+            "battery_temp_le_40": true,
+            "headroom_lt_0_9": true,
+            "mem_available_ge_1500mib": true,
+            "sample_fresh": true,
+            "storage_ge_2gib": true,
+            "telemetry_complete": true,
+            "thermal_status_eq_0": true
+          },
+          "max_sample_age_s": 15.0,
+          "memory": {
+            "MemAvailable_kb": 2063284,
+            "MemTotal_kb": 7373748
+          },
+          "probe_interval_guard_s": 10.5,
+          "reasons": [],
+          "sample_age_s": 4.3909787660013535,
+          "schema": "ksr2.admission/v1",
+          "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+          "storage_free_bytes": 27778285568,
+          "thermal": {
+            "battery_temp_tenths": -1,
+            "headroom_10s": 0.843333,
+            "memavailable_kb": 2060772,
+            "source": "NDK_AThermal(dlopen)+sysfs",
+            "thermal_status": 0
+          },
+          "ts_mono": 24951.173132999,
+          "ts_utc": "2026-12-09T20:27:25Z"
+        },
+        "batch_size": 256,
+        "command": "<ksr2-workspace>/build/ksr2 run --db <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r2/db.sqlite --workers 4 --ops 10000 --batch 256 --seed 5427772351909546318 --mode group --lease-ms 5000 --authority-timeout-ms 60000 --out <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r2/run.json --run-id E6-C-w4-b256-r2 --engine async --wal-autockpt 0 --rate 29854 --reject-after-us 50000 --wal-max-bytes 1073741824 --variant C",
+        "confirmed": 10000,
+        "controlled_stop": false,
+        "db_retained": false,
+        "db_sha256": "673332e92a757043d0b7ed99ef71a2ff8e833fb3773e803bf4829ba883439a94",
+        "engine": {
+          "authority": {
+            "authority_lost": false,
+            "losses": 0,
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewal_policy_ok": true,
+            "renewals": 0
+          },
+          "authority_acquisitions": 1,
+          "authority_lost_rejects": 0,
+          "batch_size": 256,
+          "batches": 429,
+          "busy": {
+            "app_retries": 0,
+            "budget_exceeded": 0,
+            "callbacks": 0,
+            "returns": {
+              "busy": 0,
+              "busy_snapshot": 0,
+              "other": 0
+            },
+            "wait_ns": 0
+          },
+          "busy_waits": 0,
+          "checkpoint_ms": 29,
+          "config": {
+            "busy_budget_ms": 5000,
+            "busy_cumulative_ms": 120000,
+            "busy_max_callbacks": 5000,
+            "synchronous_full": true,
+            "vfs_profile": false,
+            "wal_autocheckpoint": 0,
+            "wal_max_bytes": 1073741824,
+            "wal_mode": true
+          },
+          "cpu": {
+            "pct": 95.85,
+            "sys_us": 150020,
+            "user_us": 172442
+          },
+          "engine": "async",
+          "engine_version": "1.1.0",
+          "error": "",
+          "fence_rejections": 0,
+          "integrity": "ok",
+          "latency_ns": {
+            "max": 8160981,
+            "mean": 1659925.3,
+            "p50": 1276925,
+            "p95": 4092769,
+            "p99": 5950435,
+            "samples": 10000
+          },
+          "lean": false,
+          "lease_expiry_rejects": 0,
+          "lease_ms": 5000,
+          "maxrss_kb": 31200,
+          "mode": "group",
+          "ops_admitted": 10000,
+          "ops_committed": 10000,
+          "ops_duplicates": 0,
+          "ops_indeterminate": 0,
+          "ops_not_admitted": 0,
+          "ops_not_committed": 0,
+          "ops_rejected_backpressure": 0,
+          "ops_target": 10000,
+          "physical_tx": 429,
+          "pipeline": {
+            "alloc_bytes": 693392,
+            "alloc_calls": 33,
+            "alloc_delta_loop": 0,
+            "credits_per_producer": 64,
+            "max_inflight": 115,
+            "ring_capacity": 512,
+            "total_credits": 256,
+            "zero_alloc_observed": true
+          },
+          "queue_wait_ns": {
+            "max": 3260346,
+            "p50": 390923,
+            "p95": 1140616,
+            "p99": 2002807,
+            "samples": 10000
+          },
+          "rc": 0,
+          "resources": 16,
+          "retries": 0,
+          "run_id": "E6-C-w4-b256-r2",
+          "rusage": {
+            "nivcsw": 505,
+            "nvcsw": 9141
+          },
+          "schema": "ksr2.run/v1",
+          "seed": 5427772351909546318,
+          "sqlite_tx_per_s": 1278.134,
+          "sqlite_tx_total": 430,
+          "stages_ns": {
+            "backpressure": {
+              "max": 4915789,
+              "mean": 259334.1,
+              "p50": 76338,
+              "p95": 1555750,
+              "p99": 3411576,
+              "samples": 10000
+            },
+            "commit": {
+              "max": 3264115,
+              "mean": 941924.0,
+              "p50": 735307,
+              "p95": 2015270,
+              "p99": 2925230,
+              "samples": 10000
+            },
+            "delivery": {
+              "max": 11599539,
+              "mean": 3616478.0,
+              "p50": 3377769,
+              "p95": 7260692,
+              "p99": 8787193,
+              "samples": 10000
+            },
+            "e2e": {
+              "max": 8160981,
+              "mean": 1659925.3,
+              "p50": 1276925,
+              "p95": 4092769,
+              "p99": 5950435,
+              "samples": 10000
+            },
+            "prep": {
+              "max": 1908923,
+              "mean": 2262.6,
+              "p50": 1308,
+              "p95": 4500,
+              "p99": 10731,
+              "samples": 10000
+            },
+            "queue_wait": {
+              "max": 3260346,
+              "mean": 456348.0,
+              "p50": 390923,
+              "p95": 1140616,
+              "p99": 2002807,
+              "samples": 10000
+            }
+          },
+          "state_digest": "545d496cfa27a96dfdf95df6df8151db4a877400a480a27fe5407c36ea50c120",
+          "status": 0,
+          "throughput_ops_s": 29724.039,
+          "throughput_tx_s": 1275.161,
+          "variant": "C",
+          "vfs": {
+            "db_xsync_calls": 0,
+            "db_xsync_errors": 0,
+            "db_xwrite_bytes": 0,
+            "db_xwrite_calls": 0,
+            "db_xwrite_errors": 0,
+            "db_xwrite_requested_bytes": 0,
+            "physical_nand_writes": "NOT_OBSERVED",
+            "registered": false,
+            "wal_write_amplification": "computed_by_harness",
+            "wal_xsync_calls": 0,
+            "wal_xsync_errors": 0,
+            "wal_xwrite_bytes": 0,
+            "wal_xwrite_calls": 0,
+            "wal_xwrite_errors": 0,
+            "wal_xwrite_requested_bytes": 0
+          },
+          "vmhwm_kb": 10148,
+          "wal": {
+            "admin_wal_bytes": 31035992,
+            "autocheckpoint": 0,
+            "checkpoint_complete": true,
+            "committed_frame_growth": 7533,
+            "external_writes": 0,
+            "frame_bytes": 4120,
+            "frames_current": 1,
+            "frames_peak": 7533,
+            "generation_verified": true,
+            "hook_calls": 433,
+            "installed": true,
+            "max_bytes": 1073741824,
+            "page_size": 4096,
+            "stop_triggered": false
+          },
+          "window": {
+            "integral_ops_per_s": 26034.204,
+            "latency_basis": "scheduled",
+            "t_close_ns": 24955996488803,
+            "t_window_start_ns": 24955612378726,
+            "wall_ns": 336428038,
+            "window_s": 0.384110077
+          },
+          "worker_id": 0,
+          "workers": 4
+        },
+        "experiment": "E6",
+        "init_rc": 0,
+        "killed": false,
+        "level": 4,
+        "mode": "group",
+        "ops_target": 10000,
+        "rc": 0,
+        "replicate": 2,
+        "schema": "ksr2.block/v1",
+        "seed": 5427772351909546318,
+        "status": "VERIFIED",
+        "status_code": 0,
+        "t_close_mono": 24956.040586418,
+        "t_integral_ops_s": 21986.22733468805,
+        "t_start_mono": 24955.585756226,
+        "trace": null,
+        "variant": "C",
+        "variant_label": "v1.1-C async FIFO single writer + Alignas64 + zero-alloc",
+        "verification": {
+          "_rc": 0,
+          "_stderr": "",
+          "_stdout": "{\"authority_states\": {\"final_state\": \"RELEASED\", \"reacquisitions\": 0, \"releases\": 1, \"renewals\": 0, \"status\": \"ok\", \"transitions\": 3}, \"checks\": {\"authority_states\": \"ok\", \"classification\": \"ok\", \"fencing\": \"ok\", \"integrity\": \"ok\", \"replay\": \"ok\", \"runs\": \"ok\", \"transactions\": \"ok\", \"workload\": \"ok\"}, \"classification\": {\"COMMITTED_WITHOUT_ACK\": 10000, \"NOT_COMMITTED\": 0, \"NOT_STARTED\": 0}, \"counts\": {\"authority_acquisitions\": 1, \"history\": 10000, \"operations\": 10000, \"transactions\": 429}, \"expected_ops\": 10000, \"fence_tokens\": 1, \"initial_balance\": 1000000, \"missing_ops\": 0, \"observed_ops\": 10000, \"ops_root\": \"072464ab40a0f0a89c811bf0aa7b0bfa42172b9fc6efa7c8983de1772e24a455\", \"resources\": 16, \"schema\": \"ksr2.verification/v1\", \"schema_version\": 2, \"semantic_digest\": \"be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3\", \"source\": \"<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r2/db.sqlite\", \"source_sha256\": {\"\": \"673332e92a757043d0b7ed99ef71a2ff8e833fb3773e803bf4829ba883439a94\"}, \"state_digest\": \"545d496cfa27a96dfdf95df6df8151db4a877400a480a27fe5407c36ea50c120\", \"status\": \"VERIFIED\", \"transactions\": 429}\n",
+          "authority_states": {
+            "final_state": "RELEASED",
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewals": 0,
+            "status": "ok",
+            "transitions": 3
+          },
+          "checks": {
+            "authority_states": "ok",
+            "classification": "ok",
+            "fencing": "ok",
+            "integrity": "ok",
+            "replay": "ok",
+            "runs": "ok",
+            "transactions": "ok",
+            "workload": "ok"
+          },
+          "classification": {
+            "COMMITTED_WITHOUT_ACK": 10000,
+            "NOT_COMMITTED": 0,
+            "NOT_STARTED": 0
+          },
+          "counts": {
+            "authority_acquisitions": 1,
+            "history": 10000,
+            "operations": 10000,
+            "transactions": 429
+          },
+          "expected_ops": 10000,
+          "fence_tokens": 1,
+          "initial_balance": 1000000,
+          "missing_ops": 0,
+          "observed_ops": 10000,
+          "ops_root": "072464ab40a0f0a89c811bf0aa7b0bfa42172b9fc6efa7c8983de1772e24a455",
+          "resources": 16,
+          "schema": "ksr2.verification/v1",
+          "schema_version": 2,
+          "semantic_digest": "be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3",
+          "source": "<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r2/db.sqlite",
+          "source_sha256": {
+            "": "673332e92a757043d0b7ed99ef71a2ff8e833fb3773e803bf4829ba883439a94"
+          },
+          "state_digest": "545d496cfa27a96dfdf95df6df8151db4a877400a480a27fe5407c36ea50c120",
+          "status": "VERIFIED",
+          "transactions": 429
+        },
+        "verified": true,
+        "wall_s": 0.45483019200037234,
+        "warmup": null
+      },
+      "fraction_of_capacity": 0.75,
+      "target_rate": 29854
+    },
+    {
+      "block": {
+        "admission": {
+          "battery": {
+            "charge_counter": 1713836,
+            "current": -944000,
+            "current_average": -1330,
+            "cycle": 0,
+            "health": "GOOD",
+            "level": 45,
+            "percentage": 45,
+            "plugged": "UNPLUGGED",
+            "present": true,
+            "scale": 100,
+            "status": "DISCHARGING",
+            "technology": "Li-ion",
+            "temperature": 32.2,
+            "voltage": 3676
+          },
+          "decision": "ADMIT",
+          "gates": {
+            "battery_ge_20_or_charging": true,
+            "battery_temp_le_40": true,
+            "headroom_lt_0_9": true,
+            "mem_available_ge_1500mib": true,
+            "sample_fresh": true,
+            "storage_ge_2gib": true,
+            "telemetry_complete": true,
+            "thermal_status_eq_0": true
+          },
+          "max_sample_age_s": 15.0,
+          "memory": {
+            "MemAvailable_kb": 2063284,
+            "MemTotal_kb": 7373748
+          },
+          "probe_interval_guard_s": 10.5,
+          "reasons": [],
+          "sample_age_s": 5.6754927649999445,
+          "schema": "ksr2.admission/v1",
+          "source": "thermal_probe (NDK AThermal) + termux-battery-status",
+          "storage_free_bytes": 27778285568,
+          "thermal": {
+            "battery_temp_tenths": -1,
+            "headroom_10s": 0.843333,
+            "memavailable_kb": 2060772,
+            "source": "NDK_AThermal(dlopen)+sysfs",
+            "thermal_status": 0
+          },
+          "ts_mono": 24951.173132999,
+          "ts_utc": "2026-12-09T20:27:25Z"
+        },
+        "batch_size": 256,
+        "command": "<ksr2-workspace>/build/ksr2 run --db <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r3/db.sqlite --workers 4 --ops 10000 --batch 256 --seed 5427772351909546318 --mode group --lease-ms 5000 --authority-timeout-ms 60000 --out <ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r3/run.json --run-id E6-C-w4-b256-r3 --engine async --wal-autockpt 0 --rate 35825 --reject-after-us 50000 --wal-max-bytes 1073741824 --variant C",
+        "confirmed": 10000,
+        "controlled_stop": false,
+        "db_retained": false,
+        "db_sha256": "57136ddf36f34b888a93166ddb78cac2eead5a5b002201415a7e000cd93d43d1",
+        "engine": {
+          "authority": {
+            "authority_lost": false,
+            "losses": 0,
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewal_policy_ok": true,
+            "renewals": 0
+          },
+          "authority_acquisitions": 1,
+          "authority_lost_rejects": 0,
+          "batch_size": 256,
+          "batches": 171,
+          "busy": {
+            "app_retries": 0,
+            "budget_exceeded": 0,
+            "callbacks": 0,
+            "returns": {
+              "busy": 0,
+              "busy_snapshot": 0,
+              "other": 0
+            },
+            "wait_ns": 0
+          },
+          "busy_waits": 0,
+          "checkpoint_ms": 21,
+          "config": {
+            "busy_budget_ms": 5000,
+            "busy_cumulative_ms": 120000,
+            "busy_max_callbacks": 5000,
+            "synchronous_full": true,
+            "vfs_profile": false,
+            "wal_autocheckpoint": 0,
+            "wal_max_bytes": 1073741824,
+            "wal_mode": true
+          },
+          "cpu": {
+            "pct": 105.76,
+            "sys_us": 89364,
+            "user_us": 210843
+          },
+          "engine": "async",
+          "engine_version": "1.1.0",
+          "error": "",
+          "fence_rejections": 0,
+          "integrity": "ok",
+          "latency_ns": {
+            "max": 17915145,
+            "mean": 4157201.3,
+            "p50": 3247914,
+            "p95": 10855661,
+            "p99": 13947114,
+            "samples": 10000
+          },
+          "lean": false,
+          "lease_expiry_rejects": 0,
+          "lease_ms": 5000,
+          "maxrss_kb": 31200,
+          "mode": "group",
+          "ops_admitted": 10000,
+          "ops_committed": 10000,
+          "ops_duplicates": 0,
+          "ops_indeterminate": 0,
+          "ops_not_admitted": 0,
+          "ops_not_committed": 0,
+          "ops_rejected_backpressure": 0,
+          "ops_target": 10000,
+          "physical_tx": 171,
+          "pipeline": {
+            "alloc_bytes": 693392,
+            "alloc_calls": 33,
+            "alloc_delta_loop": 0,
+            "credits_per_producer": 64,
+            "max_inflight": 161,
+            "ring_capacity": 512,
+            "total_credits": 256,
+            "zero_alloc_observed": true
+          },
+          "queue_wait_ns": {
+            "max": 9847808,
+            "p50": 848346,
+            "p95": 2880961,
+            "p99": 8194077,
+            "samples": 10000
+          },
+          "rc": 0,
+          "resources": 16,
+          "retries": 0,
+          "run_id": "E6-C-w4-b256-r3",
+          "rusage": {
+            "nivcsw": 261,
+            "nvcsw": 6715
+          },
+          "schema": "ksr2.run/v1",
+          "seed": 5427772351909546318,
+          "sqlite_tx_per_s": 605.961,
+          "sqlite_tx_total": 172,
+          "stages_ns": {
+            "backpressure": {
+              "max": 10835374,
+              "mean": 939887.9,
+              "p50": 96724,
+              "p95": 4614450,
+              "p99": 7361650,
+              "samples": 10000
+            },
+            "commit": {
+              "max": 9813923,
+              "mean": 2049929.3,
+              "p50": 1856077,
+              "p95": 3176346,
+              "p99": 9813923,
+              "samples": 10000
+            },
+            "delivery": {
+              "max": 9282885,
+              "mean": 1991957.4,
+              "p50": 1664462,
+              "p95": 5319577,
+              "p99": 7947770,
+              "samples": 10000
+            },
+            "e2e": {
+              "max": 17915145,
+              "mean": 4157201.3,
+              "p50": 3247914,
+              "p95": 10855661,
+              "p99": 13947114,
+              "samples": 10000
+            },
+            "prep": {
+              "max": 4551539,
+              "mean": 4342.6,
+              "p50": 961,
+              "p95": 7500,
+              "p99": 13270,
+              "samples": 10000
+            },
+            "queue_wait": {
+              "max": 9847808,
+              "mean": 1162960.2,
+              "p50": 848346,
+              "p95": 2880961,
+              "p99": 8194077,
+              "samples": 10000
+            }
+          },
+          "state_digest": "dba8962415170abaf319217c24ef9bd6a6a26abaf57a65a7d44a608e85f6a121",
+          "status": 0,
+          "throughput_ops_s": 35230.281,
+          "throughput_tx_s": 602.438,
+          "variant": "C",
+          "vfs": {
+            "db_xsync_calls": 0,
+            "db_xsync_errors": 0,
+            "db_xwrite_bytes": 0,
+            "db_xwrite_calls": 0,
+            "db_xwrite_errors": 0,
+            "db_xwrite_requested_bytes": 0,
+            "physical_nand_writes": "NOT_OBSERVED",
+            "registered": false,
+            "wal_write_amplification": "computed_by_harness",
+            "wal_xsync_calls": 0,
+            "wal_xsync_errors": 0,
+            "wal_xwrite_bytes": 0,
+            "wal_xwrite_calls": 0,
+            "wal_xwrite_errors": 0,
+            "wal_xwrite_requested_bytes": 0
+          },
+          "vmhwm_kb": 10012,
+          "wal": {
+            "admin_wal_bytes": 16372912,
+            "autocheckpoint": 0,
+            "checkpoint_complete": true,
+            "committed_frame_growth": 3974,
+            "external_writes": 0,
+            "frame_bytes": 4120,
+            "frames_current": 1,
+            "frames_peak": 3974,
+            "generation_verified": true,
+            "hook_calls": 175,
+            "installed": true,
+            "max_bytes": 1073741824,
+            "page_size": 4096,
+            "stop_triggered": false
+          },
+          "window": {
+            "integral_ops_per_s": 31036.227,
+            "latency_basis": "scheduled",
+            "t_close_ns": 24957213339456,
+            "t_window_start_ns": 24956891135341,
+            "wall_ns": 283846731,
+            "window_s": 0.322204115
+          },
+          "worker_id": 0,
+          "workers": 4
+        },
+        "experiment": "E6",
+        "init_rc": 0,
+        "killed": false,
+        "level": 4,
+        "mode": "group",
+        "ops_target": 10000,
+        "rc": 0,
+        "replicate": 3,
+        "schema": "ksr2.block/v1",
+        "seed": 5427772351909546318,
+        "status": "VERIFIED",
+        "status_code": 0,
+        "t_close_mono": 24957.279671879,
+        "t_integral_ops_s": 24787.074260468686,
+        "t_start_mono": 24956.876235802,
+        "trace": null,
+        "variant": "C",
+        "variant_label": "v1.1-C async FIFO single writer + Alignas64 + zero-alloc",
+        "verification": {
+          "_rc": 0,
+          "_stderr": "",
+          "_stdout": "{\"authority_states\": {\"final_state\": \"RELEASED\", \"reacquisitions\": 0, \"releases\": 1, \"renewals\": 0, \"status\": \"ok\", \"transitions\": 3}, \"checks\": {\"authority_states\": \"ok\", \"classification\": \"ok\", \"fencing\": \"ok\", \"integrity\": \"ok\", \"replay\": \"ok\", \"runs\": \"ok\", \"transactions\": \"ok\", \"workload\": \"ok\"}, \"classification\": {\"COMMITTED_WITHOUT_ACK\": 10000, \"NOT_COMMITTED\": 0, \"NOT_STARTED\": 0}, \"counts\": {\"authority_acquisitions\": 1, \"history\": 10000, \"operations\": 10000, \"transactions\": 171}, \"expected_ops\": 10000, \"fence_tokens\": 1, \"initial_balance\": 1000000, \"missing_ops\": 0, \"observed_ops\": 10000, \"ops_root\": \"5f4651892e59f65b56e39c421ac1ea2df5ee953dcf7b7038f2b3d968fd63aea8\", \"resources\": 16, \"schema\": \"ksr2.verification/v1\", \"schema_version\": 2, \"semantic_digest\": \"be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3\", \"source\": \"<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r3/db.sqlite\", \"source_sha256\": {\"\": \"57136ddf36f34b888a93166ddb78cac2eead5a5b002201415a7e000cd93d43d1\"}, \"state_digest\": \"dba8962415170abaf319217c24ef9bd6a6a26abaf57a65a7d44a608e85f6a121\", \"status\": \"VERIFIED\", \"transactions\": 171}\n",
+          "authority_states": {
+            "final_state": "RELEASED",
+            "reacquisitions": 0,
+            "releases": 1,
+            "renewals": 0,
+            "status": "ok",
+            "transitions": 3
+          },
+          "checks": {
+            "authority_states": "ok",
+            "classification": "ok",
+            "fencing": "ok",
+            "integrity": "ok",
+            "replay": "ok",
+            "runs": "ok",
+            "transactions": "ok",
+            "workload": "ok"
+          },
+          "classification": {
+            "COMMITTED_WITHOUT_ACK": 10000,
+            "NOT_COMMITTED": 0,
+            "NOT_STARTED": 0
+          },
+          "counts": {
+            "authority_acquisitions": 1,
+            "history": 10000,
+            "operations": 10000,
+            "transactions": 171
+          },
+          "expected_ops": 10000,
+          "fence_tokens": 1,
+          "initial_balance": 1000000,
+          "missing_ops": 0,
+          "observed_ops": 10000,
+          "ops_root": "5f4651892e59f65b56e39c421ac1ea2df5ee953dcf7b7038f2b3d968fd63aea8",
+          "resources": 16,
+          "schema": "ksr2.verification/v1",
+          "schema_version": 2,
+          "semantic_digest": "be0005fbff73dd59ce6c989fbb91aaa6c956a6778840c8b71aedc3c3ca34b1f3",
+          "source": "<ksr2-workspace>/results/experiments/blocks/E6-C-w4-b256-r3/db.sqlite",
+          "source_sha256": {
+            "": "57136ddf36f34b888a93166ddb78cac2eead5a5b002201415a7e000cd93d43d1"
+          },
+          "state_digest": "dba8962415170abaf319217c24ef9bd6a6a26abaf57a65a7d44a608e85f6a121",
+          "status": "VERIFIED",
+          "transactions": 171
+        },
+        "verified": true,
+        "wall_s": 0.40343607700197026,
+        "warmup": null
+      },
+      "fraction_of_capacity": 0.9,
+      "target_rate": 35825
+    }
+  ],
+  "schema": "ksr2.experiment/v1"
+}
