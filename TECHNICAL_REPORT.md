@@ -1,5 +1,21 @@
 # KSR2 v1.1 Technical Report
 
+## Evidence scope
+
+This report describes a public engineering evidence study. Aggregated JSON
+summaries and this report are the published evidence; private source, harnesses,
+raw traces, per-block databases, and the frozen private manifest are not
+included in this repository. Historical commands below are methodology
+descriptions, not publicly executable reproduction instructions.
+
+The I13 aggregate of `467,711` precedence relationships is published, while the
+underlying private trace is not. Independent deterministic oracle and
+sanitizer mechanisms are not presented as independent human or third-party
+experimental replication.
+
+Completion of the final independent adversarial source-code review was not
+established by the public evidence.
+
 ## 1. Scope
 
 This report covers the engineering release `KSR2 1.1.0` and the measured
@@ -78,7 +94,8 @@ Seven external `SIGKILL` scenarios, all **PASS**, `confirmed_loss = 0`,
   pending WAL is verified with `main_only_ops = 0`.
 * I13 fixture: 1,000 operations, `ops_observed = 1000`,
   `ops_excluded_idempotent = 0`, `precedence_edges_checked = 467,711`,
-  `violations = 0`. The seventh negative swaps only timestamps between two
+  `violations = 0` in the published aggregate result; the underlying private
+  trace is retained outside this repository. The seventh negative swaps only timestamps between two
   non-overlapping operations and is rejected by I13 alone
   (`db_checks_passed_before_precedence = true`,
   `only_precedence_rejected = true`).
@@ -269,7 +286,7 @@ consistency **6/7**, exact two-sided paired sign-permutation
 sign assignments). The one non-positive block is a practical tie (ratio 0.998),
 not a regression: it is reported as measured and counted against the hypothesis.
 
-### 5.2 Partial regression in `durability` (batch = 1)
+### 5.2 Partial performance regression in `durability` (batch = 1)
 
 `v1.1-C` is **slower** than `v1.0-reexec` in durability mode:
 median ratios w1 0.42 (0/5),
@@ -284,8 +301,9 @@ user-space writer. The v1.0 durability path has each worker commit directly on i
 own connection under a retained long lease; the SQLite write lock serialises the
 commits without an extra user-space queue, and the OS scheduler overlaps the
 fsync waits. The v1.1-C pipeline is therefore a net cost when the batch size is 1.
-This is a measured trade-off of the grouped-mode optimisation, not a hidden
-failure, and it is reported as a partial regression.
+This is a measured throughput trade-off under the tested durability
+configuration, not evidence of reduced durability guarantees. It is reported
+as a partial performance regression.
 
 ### 5.3 `main` worker scaling
 
@@ -323,7 +341,11 @@ See `LIMITATIONS.md`. The main ones: thermal pacing, TSan classification,
 unsupported LeakSanitizer, no physical power-loss test, VFS statistics never
 imply NAND writes, and I13 is empirical rather than formal.
 
-## 7. Reproduction
+## 7. Historical reproduction methodology
+
+The commands below describe the frozen private development methodology. They
+are not publicly executable reproduction instructions because the source,
+harnesses, and raw evidence are retained privately.
 
 ```sh
 make all
