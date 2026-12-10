@@ -251,16 +251,51 @@ Measured un-paced capacity at `main/w4`: **39806 ops/s**.
 | 37616 | 10000 | 10000 | 0 | 10000 | 0 | 0 | 0.0 % | 2940.4 | 11133.1 |
 | 41198 | 10000 | 10000 | 0 | 10000 | 0 | 0 | 0.0 % | 2073.4 | 9087.1 |
 
-Little's-law coherence (`L ≈ λ·W`, using p50 as W):
+Derived mean-occupancy estimate (illustrative, not empirical validation).
+For a finite block, the time-averaged number of operations in the system over
+an interval `T` that contains every arrival and departure equals
+`N · W̄ / T`. Using `N = engine.ops_committed`, `W̄ = engine.latency_ns.mean`
+(`ack − scheduled`) and `T = engine.window.wall_ns` gives
+`L̂ = engine.throughput_ops_s · W̄`, because `throughput_ops_s = N / wall_ns`
+in every E6 block. All inputs are published in `results/E6-summary.json`; no
+measurement was added or altered.
 
-| Target rate | λ (ops/s) | W (s) | L = λW |
-|---:|---:|---:|---:|
-| 9951 | 9951 | 0.000858 | 8.534 |
-| 19903 | 10000 | 0.001221 | 12.215 |
-| 29854 | 10000 | 0.001277 | 12.769 |
-| 35825 | 10000 | 0.003248 | 32.479 |
-| 37616 | 10000 | 0.002940 | 29.404 |
-| 41198 | 10000 | 0.002073 | 20.734 |
+| Target rate | N | `wall_ns` (ms) | λ = N/T (ops/s) | W̄ (ms) | L̂ = λW̄ | L̂ with other published intervals | Superseded `L_little` |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 9951 | 10000 | 1006.2 | 9,939 | 1.004 | **10.0** | 9.5 – 8.7 | 8.5 |
+| 19903 | 10000 | 503.8 | 19,848 | 1.501 | **29.8** | 26.4 – 22.9 | 12.2 |
+| 29854 | 10000 | 336.4 | 29,724 | 1.660 | **49.3** | 43.2 – 36.5 | 12.8 |
+| 35825 | 10000 | 283.8 | 35,230 | 4.157 | **146.5** | 129.0 – 103.0 | 32.5 |
+| 37616 | 10000 | 268.3 | 37,271 | 3.827 | **142.6** | 124.9 – 108.3 | 29.4 |
+| 41198 | 10000 | 244.6 | 40,890 | 2.721 | **111.3** | 93.7 – 77.0 | 20.7 |
+
+Scope of this estimate:
+
+- **Population.** Latency samples, committed operations and the throughput
+  numerator are the same 10,000 operations per block (0 rejected, 0 pending).
+- **System boundary and interval — not established.** `W̄` starts at each
+  operation's scheduled time and ends at acknowledgement; the start and end
+  events of `wall_ns` are not documented in the public evidence. `wall_ns`
+  exceeds the schedule span `N/target_rate` by 1.2–4.7 ms, which is consistent
+  with, but does not prove, an interval from the first scheduled arrival to the
+  last acknowledgement. The block also publishes two other intervals
+  (`window.window_s` and the supervisor `t_close_mono − t_start_mono`); using
+  them instead changes `L̂` by up to about 30% (range column).
+- **No independent occupancy measurement.** No time-averaged in-system count
+  is published. `pipeline.max_inflight` is a maximum over a narrower boundary
+  (admitted, credit-holding operations) and is not used as a check.
+- Consequently, `L̂` is an **illustrative derived occupancy estimate**. It is
+  not an empirical validation of Little's law and supports no claim beyond the
+  published latency and throughput observations.
+
+**Correction note.** The previous revision of this table, and the
+`little_law` entries of `results/E6-summary.json`
+(`lambda`, `W_p50`, `L_little`), are **superseded derived calculations**:
+they used the median instead of the mean for `W`, and in place of a measured
+arrival rate they used the target rate (`9951`) for the first row and the block
+operation count (`10000`) for every higher target rate. The
+JSON file is preserved unchanged, with its recorded checksum; all measured
+E6 observations above, and the E1 confirmatory result, are unaffected.
 
 #### 4.10 E7 — concurrent readers and WAL pinning
 
